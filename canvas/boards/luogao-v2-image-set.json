@@ -1,0 +1,727 @@
+{
+  "version": 1,
+  "id": "luogao-v2-image-set",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "nodes": [
+    {
+      "id": "v2-bg-01",
+      "type": "image",
+      "title": "BG-01｜玩家电脑桌面与模拟浏览器全局底层背景（深夜卧室暗光环境）",
+      "description": "全局底层背景（贯穿第一至第十部分）。暗调环境氛围 · 中心暗角留白；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "深夜关灯的房间窗户背景虚化摄影，窗玻璃上沾满潮湿的雾气和水珠，窗外是浓雾笼罩的中国小县城寂静街道，远处只有一两盏昏黄模糊的路灯光晕，极浅景深大光圈虚化背景，暗青黑色调，适合作为网页游戏全屏底层背景壁纸，低对比度不抢视觉焦点\n\n构图和叙事：深夜未开灯的书房桌面背景虚化视角，窗外是黑沉沉的梅雨雾夜，隐约可见远处小县城路灯晕开的一团团昏黄雾光，玻璃窗上凝结着细密水珠，画面整体极暗且柔和虚化，方便上方悬浮显示模拟手机窗口与 2006 复古浏览器。\n\nEnglish visual brief: Out-of-focus dark bedroom window background at late night with lights off, condensation droplets and damp mist on the glass, outside is a silent fog-shrouded small Chinese county street with one or two distant blurry dim yellow streetlight halos, shallow depth of field bokeh, dark cyan-black muted tones, subtle low-contrast full-screen UI backdrop.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "95ff2f04-ac53-45ca-85f7-6d9c0961585b"
+      }
+    },
+    {
+      "id": "v2-bg-02",
+      "type": "image",
+      "title": "BG-02｜模拟手机端：陈宇微信聊天背景壁纸（大雾封山预警夜）",
+      "description": "第一部分 & 第七部分 · 手机微信聊天窗口背景。阴冷雾夜 · 低饱和手机壁纸；9:16。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "竖屏手机壁纸构图，傍晚阴沉天色下的中国南方青山山脉，山顶被厚重漆黑的乌云笼罩，山腰和山脚河流升起灰白色薄雾，低饱和度灰蓝色调，轻微柔焦背景质感，简洁安静，适合做微信聊天背景图\n\n构图和叙事：竖屏手机聊天背景图。阴沉的傍晚时分，河南罗山西南灵山山脉被厚重黑云压顶，山脚下竹竿河岸升起灰白色浓雾，画面经过柔光与低饱和降噪处理，保证上方绿色与白色微信气泡文字清晰易读。\n\nEnglish visual brief: Vertical smartphone wallpaper composition, overcast gloomy dusk over a green mountain range in southern Henan, thick dark storm clouds capping the summit with pale grey mist rising from the river at the foot, desaturated grey-blue palette, soft subtle blur, clean minimalist chat background.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "9:16",
+        "images": [],
+        "assetId": "ea8df7fd-f015-40f0-ae85-ab5d48a822b7"
+      }
+    },
+    {
+      "id": "v2-bg-03",
+      "type": "image",
+      "title": "BG-03｜网页 01《千度一下》复古网页浅灰网格与微噪点底纹",
+      "description": "第二部分 · 千度搜索引擎页面背景。2006 Web 1.0 极简浅灰底纹；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "2006年早期复古网页纯白浅灰微纹理背景，极细腻的CRT老式显示器扫描线质感，边缘带有极其轻微的怀旧灰白渐变暗角，干净明亮极简，适合作为搜索引擎网页背景\n\n构图和叙事：2006 年早期中文门户搜索引擎的干净页面底色纹理，主体为纯白至极浅冷灰的细腻纸质微噪点，四角有极轻微的旧 CRT 显示器扫描线暗角，确保搜索框与蓝色超链接清晰锐利。\n\nEnglish visual brief: Clean off-white and ultra-light cool grey subtle textured webpage background from 2006, delicate vintage CRT monitor scanline grain, barely visible nostalgic grey vignette at the far edges, bright minimalist web 1.0 background.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "1K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "e992015d-6a0e-4200-9c99-3cac592dddd5"
+      }
+    },
+    {
+      "id": "v2-bg-04",
+      "type": "image",
+      "title": "BG-04｜网页 02《罗山高中 2006 校园网》顶部横幅（Banner）背景图",
+      "description": "第三部分 · 罗山高中校园网顶部通栏横幅。2006 政务教育网蓝白横幅；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "2006年中国重点高中官方网站顶部横幅Banner背景图，画面左侧是晴朗蓝天下整齐的红砖中学教学楼和操场一角，画面从左向右平滑渐变过渡为经典的千禧年深海蓝色底色，复古政务教育网站横幅设计风格，右侧留白用于放置网站标题文字\n\n构图和叙事：2006 年中国省级示范性高中官网典型的顶部横幅背景图：左侧为蓝天白云下庄严的红砖教学楼与飘扬的红旗，向右平滑过渡为深海蓝渐变科技光斑底色，方便右侧直接用 HTML 叠加白色艺术字“罗山县高级中学校园网”。\n\nEnglish visual brief: 2006 Chinese key high school official website top header banner background, on the left is a neat red-brick school building under a blue sky, smoothly fading toward the right into a classic Y2K deep ocean-blue gradient background with subtle light streaks, retro educational portal banner design with clean negative space on the right for title text.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "e0793776-baa0-45ab-b24d-af92a73e018b"
+      }
+    },
+    {
+      "id": "v2-bg-05",
+      "type": "image",
+      "title": "BG-05｜网页 03《天涯怀旧版 BBS》2009年论坛淡青蓝背景底图",
+      "description": "第四部分 · 天涯怀旧版帖子阅读页背景。2009 经典论坛淡蓝灰背景；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "2009年中国经典BBS论坛网页背景图，整体为护眼的淡青蓝色与浅灰白色，左右两侧边缘点缀极淡的灰色竹叶水墨剪影暗纹，中间大面积纯洁浅色留白区域，复古中文论坛网页底图\n\n构图和叙事：模仿 2009 年天涯社区“豫南风情”版块的经典淡青蓝色网页两侧留白背景，两侧有极简竖向古风竹影水墨暗纹，中央大面积为干净的浅蓝白阅读底色，用于承载 1 楼至 14 楼长帖内容。\n\nEnglish visual brief: Classic 2009 Chinese BBS forum webpage background, soothing pale cyan-blue and light off-white palette, faint minimalist grey ink-wash bamboo silhouettes along the far left and right margins, large clean light-colored center reading area, retro Chinese web forum backdrop.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "1K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "2f12c66d-812e-4ee5-84be-a39bd12d8273"
+      }
+    },
+    {
+      "id": "v2-bg-06a",
+      "type": "image",
+      "title": "BG-06A｜网页 04《老刘头大肠汤官网》2004 土味大红大绿喜庆背景（常态）",
+      "description": "第五部分 · 老刘头大肠汤官网初始状态背景。2004 刺眼土味红黄渐变背景；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "2004年中国早期个体户自建网页的土味喜庆背景图，高饱和度大红色与亮黄色渐变底色，边缘带有粗糙的金色传统祥云像素花纹，千禧年古早网页审美，色彩浓郁复古\n\n构图和叙事：2004 年县城个体户自建网站的典型“土味喜庆”网页背景：高饱和度的中国红与明黄色放射状渐变底色，边缘装饰着像素风金色祥云与热气腾腾的线条暗纹，还原原作“我已经完全学会了设计”的古早粗糙感。\n\nEnglish visual brief: 2004 early Chinese small-business homemade webpage garish festive background, high-saturation bright red and yellow radial gradient, crude pixelated golden traditional cloud borders, authentic Y2K amateur web design aesthetic.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "1K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "0cc82fd3-16a3-4c0d-b5cf-94e783bb1121"
+      }
+    },
+    {
+      "id": "v2-bg-06b",
+      "type": "image",
+      "title": "BG-06B｜网页 04《老刘头大肠汤官网》黑化异变背景（阴森黑红泥浆暗纹）",
+      "description": "第五部分 · 点击《老店三代传人隐藏笔记》后触发。纯黑渗血 · 阴森异变背景；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "纯黑死寂恐怖网页背景图，画面四周边缘渗透出暗红色血锈水渍与缠绕的黑色干枯发丝阴影，隐约可见几张破旧泛黄的1959年旧票据残影沉在黑暗角落，中央为深邃纯黑留白区域，阴森诡异的中式民俗恐怖底纹\n\n构图和叙事：由 BG-06A 骤然黑化扭曲后的网页背景：死寂的纯黑底色，四周边缘布满暗红色铁锈污渍、干枯黑色发丝缠绕阴影以及模糊的 1959 年旧粮票残影，中央保持深黑暗角以便血红色宋体《夜摊死规矩》清晰浮现。\n\nEnglish visual brief: Pitch-black horror webpage background, dark crimson rust-blood stains and tangled dead black hair shadows creeping in from the four edges, faint ghostly silhouettes of tattered 1959 ration coupons submerged in the dark corners, deep pure black center area for blood-red text overlay, eerie Chinese folk-horror texture.\n\n以输入图为常态网页的参照，仅沿用边缘装饰与中央留白的版式，彻底替换色彩与表面材质。\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "1K",
+        "aspectRatio": "16:9",
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "v2-bg-06a"
+          }
+        ],
+        "assetId": "01909d23-53fc-4985-8ffb-614fdf422afc"
+      }
+    },
+    {
+      "id": "v2-bg-07",
+      "type": "image",
+      "title": "BG-07｜平面图点位①背景：1958年北街老校门与狭小门卫室实景",
+      "description": "第三部分 · 点击平面图【点位①：北街老校门与门卫室】弹窗背景。年代锈蚀铁门 · 昏暗值班室；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "中国河南老县城老街巷口的旧高中校门背景摄影，1958年建成的红砖门柱与生锈黑色铁栅栏大门，门柱挂着褪色白底黑字旧校牌，旁边是一间狭小的老式砖砌门卫室，窗户里隐约可见旧木桌和老式电话，黄昏灰蓝色薄雾氛围，写实怀旧纪实风格\n\n构图和叙事：河南罗山老街巷口建于 1958 年的斑驳红砖门柱与生锈黑色铁栅栏校门，门柱上挂着白底黑字木制旧校牌，旁边是一间不足八平米的青砖门卫值班室，透过沾灰的小玻璃窗能看见老式木桌与摇把电话，黄昏薄雾笼罩街道。\n\nEnglish visual brief: Documentary background photography of an old Chinese county high school front gate in a historic alleyway, 1958 weathered red-brick gateposts with a rusted black iron fence gate and a faded white-and-black wooden school plaque, beside it a tiny old brick guardhouse with a dusty window showing an old wooden desk and vintage telephone, dusk grey-blue mist, nostalgic realism.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "99c02dee-83f3-4415-b021-41582491af32"
+      }
+    },
+    {
+      "id": "v2-bg-08",
+      "type": "image",
+      "title": "BG-08｜平面图点位②背景：苏式红砖老教学楼与木质楼梯走廊",
+      "description": "第三部分 · 点击平面图【点位②：苏式红砖老教学楼】弹窗背景。苏式红砖建筑 · 幽静空教室；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "中国1980年代三层苏式红砖老教学楼内部走廊与空教室背景摄影，磨损的暗红色木质楼梯扶手，水磨石地面，整齐排列的旧式双人木课桌椅，黑板上方刷着褪色红字标语，窗外白雾弥漫，阴郁安静的怀旧氛围\n\n构图和叙事：三层苏式红砖老教学楼内部视角，老旧磨损的暗红色木质楼梯扶手、斑驳水磨石地面与排满双人旧木课桌的空教室，黑板上方隐约可见红色校训字迹，窗外是白茫茫的浓雾。\n\nEnglish visual brief: Interior background photography of a 1980s three-story Soviet-style red-brick Chinese school building, worn dark-red wooden staircase banister, terrazzo floor, empty classroom with rows of vintage double wooden desks, faded red slogan painted above the blackboard, thick white fog outside the windows, moody quiet nostalgia.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "aa99952c-03ca-4466-9185-806b2cecd2d3"
+      }
+    },
+    {
+      "id": "v2-bg-09",
+      "type": "image",
+      "title": "BG-09｜平面图点位③背景：66亩老校区煤渣大操场与法国梧桐",
+      "description": "第三部分 · 点击平面图【点位③：66亩校区大操场】弹窗背景。荒废煤渣跑道 · 梧桐雾霭；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "中国老旧高中废弃大操场背景摄影，四百米黑色老式煤渣跑道边缘长出杂草，锈迹斑斑的铁制单双杠，跑道一侧种着一排高大古老的法国梧桐树，浓厚的灰白色晨雾笼罩操场远端，空旷寂静，阴冷写实风格\n\n构图和叙事：被荒草轻微侵占的 400 米老式黑色煤渣跑道与生锈单双杠，跑道西侧并排矗立着一排高大苍老的法国梧桐树，树梢隐没在清晨的灰白山雾之中，空旷寂静。\n\nEnglish visual brief: Background photography of an abandoned old Chinese high school sports field, 400-meter black cinder running track with weeds growing along the edges, rusted iron pull-up bars, a row of tall old London plane trees lining the west side, thick grey-white morning mist shrouding the far end, empty and quiet, cold realistic tone.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "5403c313-5120-4699-a968-3c75f806ec05"
+      }
+    },
+    {
+      "id": "v2-bg-10",
+      "type": "image",
+      "title": "BG-10｜平面图点位④背景：老图书室与《罗山县志》线装专架",
+      "description": "第三部分 · 点击平面图【点位④：老图书室】弹窗背景。尘封木书架 · 地方志古籍；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "中国老中学尘封图书室背景摄影，深褐色老旧木制书架上整齐摆放着泛黄的线装地方县志古籍、1970年代旧课本和牛皮纸档案袋，高窗透进微弱冷白自然光，空气中有细微灰尘颗粒，静谧厚重的历史档案氛围\n\n构图和叙事：老校区昏暗的木地板图书室，一排排高大的深褐色老式木书架上塞满了泛黄的《罗山县志》、1960–1980年代旧教材与牛皮纸档案盒，一束微弱的阴天冷光从高窗斜射进来，空气中浮着细微尘埃。\n\nEnglish visual brief: Background photography of a dusty old Chinese high school library, tall dark-brown wooden bookshelves packed with yellowed thread-bound local county gazetteers, 1970s textbooks, and kraft-paper archive boxes, a faint beam of cold overcast light entering from a high window with floating dust motes, quiet historical archival atmosphere.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "4290b400-8b84-4475-847b-07ec500a2a6e"
+      }
+    },
+    {
+      "id": "v2-bg-11",
+      "type": "image",
+      "title": "BG-11｜平面图点位⑤背景：老校区医务室砖砌平房与暗绿墙裙",
+      "description": "第三部分 · 点击平面图【点位⑤：老校区医务室】入口背景。1970年代老医务室 · 阴冷药柜；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "中国1970年代老学校医务室内部背景摄影，墙壁下半部分刷着复古暗绿色油漆墙裙，墙边摆着斑驳掉漆的白色铁皮药品柜、老式玻璃药瓶和旧木诊桌，昏暗冷色调灯光，阴冷寂静的怀旧悬疑氛围\n\n构图和叙事：教学楼西侧独立小平房改建的老校医务室内部，下半截刷着 1970 年代标志性的暗绿色油漆墙裙，墙角摆着掉漆的白色铁皮药品柜、老式水银血压计与泛黄体检登记本，门框上贴着褪色的密码提示纸条，氛围阴冷寂静。\n\nEnglish visual brief: Interior background photography of a 1970s old Chinese school infirmary, walls painted with classic dark-green dado wainscoting on the lower half, chipped white metal medicine cabinet, vintage glass medicine bottles, and an old wooden examination desk, dim cold lighting, eerie quiet suspenseful atmosphere.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "e254cbbd-251c-488b-bf6d-16c801f6edfe"
+      }
+    },
+    {
+      "id": "v2-bg-12",
+      "type": "image",
+      "title": "BG-12｜平面图点位⑥背景：实验楼后院荒坡与雾气缭绕的北端禁地",
+      "description": "第三部分 · 点击平面图【点位⑥：实验楼后院·封存古井】背景。深秋荒草禁地 · 贴地白雾；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "中国废弃老学校最北端荒凉后院背景摄影，枯黄杂草丛生，残破红砖围墙，潮湿漆黑的泥土地面上贴地流动着一层浓重的灰白色雾气，远处隐约可见一口被青石板封住的古井轮廓，阴冷压抑的民俗恐怖环境背景\n\n构图和叙事：老校区最北端荒废多年的实验楼后院，一人高的枯黄野草与残破红砖围墙包围着一片潮湿黑泥空地，地面贴着一层流动的灰白色浓雾，隐约可见空地中央青石井盖的轮廓，四周死寂压抑。\n\nEnglish visual brief: Background photography of an overgrown abandoned northern backyard behind an old Chinese school laboratory building, tall withered weeds, crumbling red-brick wall, damp black mud ground covered by a low creeping layer of dense grey-white fog, faint silhouette of a bluestone-sealed ancient well in the center, cold oppressive folk-horror environment.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "328df4d4-10fa-4aae-98c4-fa653693f157"
+      }
+    },
+    {
+      "id": "v2-bg-13",
+      "type": "image",
+      "title": "BG-13｜网页 05《七闻论坛》暗夜老校史馆胶片纹理背景",
+      "description": "第六部分 · 七闻论坛（罗高校友加密版块）背景。深炭灰档案底纹 · 暗角压迫；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "深炭黑色复古秘密网站背景纹理，隐约可见老旧泛黄纸张纤维与黑白老照片底片的极暗水印纹理，四周强烈的黑色暗角聚焦中心，阴沉压抑的调查档案网页背景\n\n构图和叙事：深炭灰至墨黑色的复古秘密论坛背景纹理，底层隐约浮现泛黄旧校史档案纸与老式胶片齿孔的暗纹，四周压暗形成强烈隧道暗角，衬托页面中央赵弘远校医的红色警告帖与《异常体检表》。\n\nEnglish visual brief: Deep charcoal-black retro secret forum webpage background texture, faint dark watermark patterns of aged yellowed archival paper fibers and vintage monochrome film strips, strong black vignette around the edges focusing attention on the center, somber oppressive investigative web background.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "1K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "f322bb34-66eb-4e10-986e-171dc8a816c1"
+      }
+    },
+    {
+      "id": "v2-bg-14",
+      "type": "image",
+      "title": "BG-14｜网页 06《北街老校区医务室旧档库》泛黄受潮牛皮纸档案桌面背景",
+      "description": "第八部分 · 医务室与后勤绝密档案库背景。1968受潮牛皮档案桌面；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "俯拍视角下的1960年代泛黄受潮牛皮纸档案背景纹理，铺满旧式牛皮纸档案袋和发黄纸张，边缘有受潮水渍、霉斑和模糊的褪色红色印章印记，四周暗角微暗，复古历史密档桌面底图\n\n构图和叙事：俯拍视角下的 1968 年老旧牛皮纸档案袋与受潮发黄的格纹旧纸铺满桌面，纸角有暗褐色霉斑、水渍与褪色红色机密印章印记，光线昏暗聚焦中央，用于承载《北街九龙井镇煞秘约》与赵弘远日记。\n\nEnglish visual brief: Overhead flat-lay background texture of damp yellowed 1960s kraft-paper archive folders and aged paper sheets, water stains, mildew spots, and faded red stamp marks near the edges, subtle dark vignette around the borders, vintage secret historical dossier backdrop.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "8d83d869-19fc-4178-8184-e423d2d17d02"
+      }
+    },
+    {
+      "id": "v2-bg-15",
+      "type": "image",
+      "title": "BG-15｜网页 07《第四面墙入侵》渗血老式显示器与黑泥水渍屏背景",
+      "description": "第九部分 · 校史档案总库后台实时篡改触发背景。第四面墙灵异入侵 · 屏幕渗血；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "恐怖电子屏幕故障背景图，老式显示器画面四周边缘不断向屏幕中央渗出粘稠的暗红色血水与漆黑泥浆水渍，屏幕中央是阴暗的黑白电视雪花噪点与微弱扫描线，极度诡异的第四面墙灵异入侵视觉背景\n\n构图和叙事：模拟老旧玻璃显示器屏幕内部被黑泥与暗红色井水浸透的恐怖背景：屏幕上下左右四条边缘不断向内渗出粘稠的暗红色血水与黑色泥浆水痕，屏幕中央呈现幽暗的黑白雪花噪点底纹，衬托自动敲出玩家姓名的《2026 阴榜替身名录》。\n\nEnglish visual brief: Horror CRT monitor screen glitch background, viscous dark crimson blood-water and pitch-black mud stains seeping inward from all four edges of the screen, dim monochrome static snow noise and faint scanlines in the dark center, unsettling fourth-wall paranormal intrusion backdrop.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "f46510dc-2fe4-4156-a75c-76c19fd90d6f"
+      }
+    },
+    {
+      "id": "v2-bg-16",
+      "type": "image",
+      "title": "BG-16｜网页 08《终局抉择终端》大雾吞没北街老校门实时监控画面背景",
+      "description": "第十部分 · 终局抉择 30 秒倒计时终端底层背景。低帧率夜视监控 · 雾中鬼影逼近；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "黑白红外夜视监控摄像头画面背景，高感光噪点与横向信号干扰雪花线，浓雾弥漫的旧学校铁门前，一个模糊的年轻男子轮廓正站在铁门外缓缓向摄像头靠近，画面整体阴暗高对比度，底部留暗用于放置操作按钮，伪纪录片监控恐怖感\n\n构图和叙事：黑白红外夜视监控摄像头（CCTV）画面背景：罗山北街老校门铁栅栏在浓雾中剧烈噪点闪烁，铁门外侧站着一个模糊的青年人影（伪人陈宇）正缓缓抬手贴向镜头，画面左上角带有监控时间戳雪花干扰线，底部保留暗部区域放置三个红色抉择按钮。\n\nEnglish visual brief: Black-and-white infrared night-vision CCTV security camera feed background, heavy grain and horizontal static interference lines, in front of a fog-shrouded old school iron gate stands a blurry young man's silhouette slowly approaching the camera from outside, high-contrast dark moody surveillance horror aesthetic with dark lower space for UI buttons.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "08586536-5506-4a57-b4a0-aac034596a5a"
+      }
+    },
+    {
+      "id": "v2-bg-17",
+      "type": "image",
+      "title": "BG-17｜结局一 / 二 / 三 通用终局暗黑浓雾与枯井深渊氛围背景",
+      "description": "第十部分 · Bad / Normal / Hidden 三个坏结局结算页全屏背景。深渊枯井 · 永夜浓雾结算底图；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "从幽深古井井底向上仰望的极暗恐怖背景摄影，潮湿长满黑苔的圆形青砖井壁向上延伸，井口远在极高处只透出一丝针眼般微弱的灰白色雾光，画面四周融入纯黑阴影，低干扰极简恐怖结算页背景\n\n构图和叙事：极简而极度压抑的深渊背景图：漆黑浓雾与潮湿青砖井壁向上延伸，只有极高处透出一丝针眼般微弱的惨白雾光，四周完全融入纯黑，确保结算页白色与血红色结局文字具备最佳阅读对比度。\n\nEnglish visual brief: Looking straight up from the bottom of a deep ancient brick well, damp black-moss-covered circular brick walls rising upward toward a tiny pinhole of pale grey-white foggy light far above, outer edges fading into pure pitch black, low-distraction minimalist horror ending screen backdrop.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "b9b80cd3-86de-4aab-af03-2a2c75f3a5c2"
+      }
+    },
+    {
+      "id": "v2-bg-18",
+      "type": "image",
+      "title": "BG-18｜结局四《云覆灵山，大雾未散》清晨竹竿河与红蓝警灯雾景背景",
+      "description": "第十部分 · True Ending 融媒体新闻快讯与最终彩蛋全局背景。黎明薄雾 · 警灯微光与宿命未散；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "清晨五点四十微亮黎明时分的中国南方小县城河畔与老街背景摄影，灰白色晨雾尚未散尽，远处老街校门口隐约闪烁着柔和的红蓝警灯与消防车灯光晕，冷清湿润的豫南清晨氛围，低饱和度柔焦背景，适合作为新闻通报页面底图\n\n构图和叙事：清晨五点四十微亮的天色下，河南罗山县城关竹竿河畔与北街老街巷口笼罩在尚未散尽的灰白色晨雾中，远处老校门口隐约闪烁着红蓝相间的警车与消防车警示灯光晕，画面经过柔和降对比处理，衬托新闻快讯与最终彩蛋弹窗。\n\nEnglish visual brief: Early dawn at 5:40 AM in a small southern Henan county town by the river and old street alleyway, lingering grey-white morning fog, faint soft red and blue police and fire truck warning light halos glowing in the misty distance near an old school gate, cold damp morning atmosphere, desaturated soft-focus news webpage backdrop.\n\n输出为一张独立的全幅背景图，按指定比例生成，不做拼图。预留文档指定的可读区域；不添加界面窗口、控件、标题或水印。若原构图提及实体校牌或嵌入监控角标，保留其叙事功能。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "d72580cb-2523-491b-a74d-c94204eebcb2"
+      }
+    },
+    {
+      "id": "v2-img-01",
+      "type": "image",
+      "title": "IMG-01｜陈宇微信现场照：模糊的夜间老教学楼与门卫室",
+      "description": "第一部分 · 微信聊天记录（2026-06-05 23:44）。手机夜拍抓拍 · 浓雾微恐；3:4。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "第一人称手机夜间偷拍视角，严重运动模糊与高感光噪点，厚重潮湿的白雾笼罩着中国县城1980年代三层苏式红砖废弃老教学楼，老教学楼三楼最右侧一间教室亮着阴森惨绿色的灯光，窗户玻璃里隐约贴着十几个密密麻麻的黑色学生人影，一楼狭小的门卫室窗户里坐着一个穿深蓝色旧式中山装的干瘦老人，头诡异地歪向一侧盯着镜头，手机弱光手电筒照明，阴冷潮湿的河南县城夏夜，真实记录感，低画质抓拍\n\n构图和叙事：第一人称手电筒夜间晃动抓拍。浓密白雾笼罩着一座1980年代苏式红砖三层老教学楼，三楼最东侧教室窗内透出幽暗惨绿灯光与密密麻麻站立的人影轮廓；一楼门卫室小方窗内坐着一位穿深蓝色旧式中山装的干瘦老人，脖子诡异歪斜，双眼漆黑无眼白，直勾勾盯着镜头。\n\nEnglish visual brief: First-person smartphone night snapshot, heavy motion blur and high-ISO grain, thick damp white fog enveloping an abandoned 1980s Chinese three-story Soviet-style red-brick high school building, eerie pale green light glowing from the far-right classroom window on the third floor with dense silhouettes pressed against the glass, inside the tiny ground-floor guardhouse window sits a gaunt elderly man in a dark blue vintage Zhongshan suit with his head unnaturally tilted staring directly at the camera, weak phone flashlight beam, creepy authentic found-footage aesthetic.\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "3:4",
+        "images": [],
+        "assetId": "ef88fa2a-551f-49f3-a3e0-54453c6828b3"
+      }
+    },
+    {
+      "id": "v2-img-02a",
+      "type": "image",
+      "title": "IMG-02A｜陈宇朋友圈配图（正常态）：老教学楼走廊与褪色红字校训",
+      "description": "第一部分 · 陈宇朋友圈（2026-06-02 18:15）。傍晚怀旧抓拍 · 线索载具；4:3。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "中国县城老旧高中教学楼二楼昏暗走廊，傍晚微弱自然光，斑驳起皮的白色石灰墙面上刷着褪色的红漆大字“求真、崇善、争优、创美”，墙角有白色粉笔手写小字“七闻加密版通行证：八字首字母大写”，水磨石地面，老式木门，走廊尽头是一扇蒙灰的暗色玻璃窗，2020年代手机随手拍纪实摄影，略带怀旧感\n\n构图和叙事：黄昏昏暗光线下，废弃中国高中老教学楼二楼走廊。斑驳脱落的白色石灰墙面上刷着八个褪色的红漆正楷大字“求真、崇善、争优、创美”，墙角有人用白色粉笔写着一行小字“七闻加密版通行证：八字首字母大写”。走廊尽头有一扇蒙满灰尘的木框玻璃窗，暗部看似空无一物。\n\nEnglish visual brief: Dimly lit second-floor corridor of an old Chinese county high school building at dusk, peeling whitewashed plaster wall painted with faded red Chinese calligraphy characters '求真、崇善、争优、创美', small white chalk handwriting near the corner, terrazzo floor, vintage wooden classroom doors, a dusty dark glass window at the far end of the corridor, candid smartphone documentary photography, nostalgic atmosphere.\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。 原稿要求写入画面的汉字、数字与物件标签应准确清晰，避免生成无关英文和伪字。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "4:3",
+        "images": [],
+        "assetId": "53817d1b-c9ea-43fa-8925-532476b69dc8"
+      }
+    },
+    {
+      "id": "v2-img-02b",
+      "type": "image",
+      "title": "IMG-02B｜陈宇朋友圈配图（提亮高能差分）：玻璃窗内侧的无五官人脸",
+      "description": "第一部分 · 朋友圈点击“查看原图 / 增强亮度”触发。高能恐怖差分 · 暗部显影；4:3。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "与昏暗老教学楼走廊相同的机位，画面强行提高曝光度并呈现阴冷的青灰色高对比度噪点，走廊尽头那扇蒙灰的木框玻璃窗内侧，死死贴着一张苍白、光滑、完全没有眼睛鼻子嘴巴的无五官青白色人脸，诡异恐怖，伪纪录片灵异发现感，高颗粒度\n\n构图和叙事：构图与 IMG-02A 完全一致，但整体曝光大幅拉高、画面偏冷青色高对比度。走廊尽头那扇蒙灰的玻璃窗内侧，死死贴着一张苍白浮肿、完全没有五官（无眼无鼻无嘴）的青白色人脸，正对着镜头方向。\n\nEnglish visual brief: Same camera angle of the old Chinese high school corridor, heavily overexposed with cold cyan-grey high-contrast digital noise, pressed tightly against the inside of the dusty glass window at the end of the corridor is a pale, smooth, faceless bluish-white human face with no eyes, nose, or mouth, unsettling analog horror discovery, heavy film grain.\n\n在输入图上做精确差分。摄像机、画幅、墙字、门窗和透视全部锁定；只改变曝光及窗玻璃内侧内容。\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。 原稿要求写入画面的汉字、数字与物件标签应准确清晰，避免生成无关英文和伪字。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "4:3",
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "v2-img-02a"
+          }
+        ],
+        "assetId": "0a155848-5ada-4e4d-9b67-d35f04a5ad35"
+      }
+    },
+    {
+      "id": "v2-img-03",
+      "type": "image",
+      "title": "IMG-03｜千度一下 2006 复古门户网站像素 Logo",
+      "description": "第二部分 · 网页 01 搜索引擎顶部。Y2K 千禧年网页 UI 资产；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "2006年中国早期互联网搜索引擎网站Logo，纯白背景，红蓝双色怀旧艺术字“千度一下”，旁边有一个简约的蓝色像素风熊掌图标，复古千禧年网页设计风格，低分辨率GIF质感，简洁扁平\n\n构图和叙事：模仿 2005–2006 年中文门户网站风格的“千度一下”网站标题 Logo，纯白底色，红蓝双色粗体宋体与像素化圆角爪印图标结合，带有早期低分辨率网页 GIF 轻微锯齿边缘。\n\nEnglish visual brief: Early 2006 Chinese web search engine portal logo on a pure white background, retro red and blue bold Chinese typography reading '千度一下' next to a simple pixelated blue paw icon, Y2K millennium web design aesthetic, low-resolution web GIF compression look, clean centered graphic.\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 原稿要求写入画面的汉字、数字与物件标签应准确清晰，避免生成无关英文和伪字。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "1K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "be5ec95a-3310-4133-ac33-33c209fb4cf9"
+      }
+    },
+    {
+      "id": "v2-img-04",
+      "type": "image",
+      "title": "IMG-04｜《罗山高中北街66亩老校区交互平面导览图》",
+      "description": "第三部分 · 网页 02 校园网历史沿革页。千禧年手绘像素校园地图；4:3。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "2006年中国高中校园网风格的俯视手绘校园平面导览图，复古像素与简笔矢量风格，淡米黄色背景，标注有红色屋顶的老教学楼、椭圆形煤渣操场、老校门、小平房医务室、图书室，在地图最北端偏僻角落画着一口被红叉标记的灰色圆形古井，中文地图标注风格，怀旧网页插图\n\n构图和叙事：2006 年校园网风格的俯视手绘简笔/像素校园平面导览图，淡米黄与浅绿底色。清晰标注南侧“北街老校门与门卫室”、中央“苏式红砖老教学楼”、西侧“66亩煤渣大操场”与“老校区医务室”、东侧“老图书室”，以及最北端荒草丛中画着红色警告叉号的“实验楼后院·封存古井”。\n\nEnglish visual brief: Top-down 2006 Chinese high school campus map illustration for an old school website, retro pixel and simple vector style on light cream background, showing a red-roofed teaching building, oval cinder running track, south front gate, small infirmary bungalow, library, and in the isolated northern corner a grey circular stone well marked with a small red warning cross, nostalgic Y2K web graphic.\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 原稿要求写入画面的汉字、数字与物件标签应准确清晰，避免生成无关英文和伪字。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "4:3",
+        "images": [],
+        "assetId": "72e5935d-0429-4ffa-aae0-1b2d0c06b55c"
+      }
+    },
+    {
+      "id": "v2-img-05",
+      "type": "image",
+      "title": "IMG-05｜实验楼后院 · 封存九龙古井特写",
+      "description": "第三部分 · 平面图点位⑥弹窗核心特写图。中式民俗禁忌 · 荒草残碑；4:3。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "中国废弃老学校后院荒草丛中，一口古老水井的井口被一块巨大的圆形青石磨盘死死压住，青石磨盘表面刻满模糊的古老道教镇煞符文并长满青苔，磨盘边缘缠绕着一根褪色破旧的红布绳，石缝底下渗出暗红色的湿润泥水，阴天冷色调，潮湿压抑的民俗恐怖氛围，写实摄影\n\n构图和叙事：罗山北街老校区实验楼后方荒草丛中，一口古老的青砖水井井口被一块直径一米五、布满青苔与模糊镇煞符文的厚重青石磨盘死死压住，磨盘边缘缠着一圈褪色发黑的红布条，石缝底部向外渗出常年不干的暗红色泥水。\n\nEnglish visual brief: In the overgrown weeds behind an abandoned old Chinese school building, an ancient brick well sealed tightly by a massive circular bluestone millstone covered in moss and weathered Taoist sealing runes, a faded frayed red cloth rope tied around the millstone edge, dark reddish muddy water seeping from beneath the stone gap, overcast cold lighting, damp oppressive Chinese folk-horror photography.\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "4:3",
+        "images": [],
+        "assetId": "00d66ac3-b805-4189-bd32-3ce2b51dee4f"
+      }
+    },
+    {
+      "id": "v2-img-06",
+      "type": "image",
+      "title": "IMG-06｜1972届“罗山五七中学”高二（3）班黑白毕业照（红墨水涂脸版）",
+      "description": "第四部分 · 网页 03 天涯怀旧版 1楼配图。1972年代银盐老照 · 红墨水涂毁；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "1972年中国高中黑白老毕业照扫描件，相纸泛黄边缘有折痕，三排穿着1970年代朴素蓝布褂和白衬衫的高中生在老砖墙前合影，照片最下方印着白色汉字“罗山五七中学七二届高二（3）班留念”，画面中其他人的面孔清晰怀旧，唯独第一排最左边一个男生的脸被人用暗红色墨水疯狂画圈涂黑涂毁，诡异悬疑，真实历史档案质感\n\n构图和叙事：一张 1972 年夏天拍摄的泛黄黑白集体毕业照扫描件，三排穿着 70 年代朴素白衬衫与蓝布褂的男女高中生坐在老教学楼前合影，照片底部印有白色宋体字“罗山五七中学七二届高二（3）班留念 1972.6”。唯独第一排最左边一名男生的脸部被人用钢笔红墨水一圈一圈狠狠涂死。\n\nEnglish visual brief: Scanned 1972 vintage black-and-white Chinese high school graduation group photo, yellowed photographic paper with worn edges, three rows of 1970s students in simple blue cotton jackets and white shirts seated in front of an old brick building, white Chinese caption at the bottom, everyone's face is clear except the boy on the far left of the front row whose face is violently scribbled out with dark red fountain pen ink, eerie mystery artifact.\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。 原稿要求写入画面的汉字、数字与物件标签应准确清晰，避免生成无关英文和伪字。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "9625d354-b4e4-4ed8-891a-a21f32f41318"
+      }
+    },
+    {
+      "id": "v2-img-07a",
+      "type": "image",
+      "title": "IMG-07A｜北街老刘头大肠汤宣传照（2004 网页常态）",
+      "description": "第五部分 · 网页 04 老刘头大肠汤官网首页。2004 早期数码相机美食照；4:3。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "2004年早期低分辨率数码相机拍摄的中国地方传统小吃大肠汤，白瓷碗里盛着热气腾腾的猪大肠、嫩血块、白豆腐块和翠绿葱花，淋着红油辣椒，放在老旧木桌上，闪光灯直射导致汤面有白色反光，略带偏色和数码噪点，复古千禧年地方美食网页配图\n\n构图和叙事：2004 年早期低像素数码相机拍摄的河南罗山传统早餐“大肠汤”。白瓷大碗里盛满奶白微红的骨汤、炖得软烂的猪大肠、嫩红血块、白水豆腐与翠绿葱花，表面浮着一层红亮油泼辣子，带有闪光灯直射反光。\n\nEnglish visual brief: Early 2004 low-resolution digital camera photo of traditional Chinese pork intestine and tofu soup in a white porcelain bowl, steaming broth with tender pork intestines, blood curd cubes, white tofu, chopped green scallions, and bright red chili oil on a worn wooden street-stall table, direct camera flash reflection, slight color cast and early CCD digital noise, nostalgic Y2K local food webpage photo.\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "4:3",
+        "images": [],
+        "assetId": "34cce83d-779d-4cfc-b291-c95ff2d64904"
+      }
+    },
+    {
+      "id": "v2-img-07b",
+      "type": "image",
+      "title": "IMG-07B｜网页异变黑化图：黑泥头发汤碗与 1959 年作废粮票",
+      "description": "第五部分 · 点击《老店三代传人隐藏笔记》后触发。生理厌恶 · 民俗异变恐怖；4:3。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "纯黑阴暗背景下的恐怖静物摄影，一只旧白瓷碗里盛满了粘稠的暗红与漆黑烂泥，黑泥表面浸泡着几把湿漉漉的干枯黑色长发，碗旁边的破旧木桌上放着三张泛黄残破的1959年中国旧粮票，冷暗恐怖光影，高颗粒度，令人毛骨悚然的民俗恐怖质感\n\n构图和叙事：纯黑死寂背景下，同一只白瓷大碗里装的不再是食物，而是一碗粘稠翻滚的黑红色腥臭烂泥，泥浆表面缠绕着几缕泡发了的干枯黑色长发；碗边昏暗的旧木桌上散落着三张泛黄破损的“1959年河南省地方粮票”。\n\nEnglish visual brief: Horror still-life photography against a pitch-black background, an old white porcelain bowl filled with thick viscous dark-red and pitch-black mud, tangled clumps of wet dead black hair floating on the surface of the sludge, beside the bowl on a scarred wooden table lie three yellowed tattered 1959 Chinese vintage grain ration coupons, cold eerie lighting, gritty folk-horror aesthetic.\n\n参照输入图同一只瓷碗与旧木桌；保留碗形和原机位，仅替换汤、粮票及光线，禁止保留任何正常食材。\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "4:3",
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "v2-img-07a"
+          }
+        ],
+        "assetId": "0775990b-5bc3-453b-9e0a-12a8c0315162"
+      }
+    },
+    {
+      "id": "v2-img-08",
+      "type": "image",
+      "title": "IMG-08｜1972届陈文斌异常体检表扫描件（体温 14.5℃ / 脉搏 0）",
+      "description": "第六部分 · 网页 05 七闻论坛赵弘远长帖附件。旧档案扫描件 · 生理恐怖细节；3:4。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "1972年中国中学泛黄纸质学生体格检查表扫描件，油印黑色表格线，顶部盖有褪色红色圆形公章“罗山五七中学医务室”，蓝色钢笔手写繁体与简体字，姓名“陈文斌”，体温栏写着“14.5℃”，脉搏栏写着“0次/分”，备注栏潦草写着“胸口无心跳”，纸张有折痕和受潮黄斑，真实历史文档扫描质感\n\n构图和叙事：一张 1972 年泛黄油印纸质《罗山五七中学学生体格检查表》高精度扫描件。表格上方盖着红色圆形公章“罗山五七中学医务室”，姓名栏蓝色钢笔手写“陈文斌”，体温栏赫然手写“14.5℃”，脉搏栏写着“0次/分”，医师备注栏用颤抖的钢笔字写着：“胸口无心跳，听诊器内仅闻风吹枯井声”。\n\nEnglish visual brief: High-resolution scan of a yellowed 1972 Chinese middle school mimeographed student physical examination form, faded red circular official stamp at the top, blue fountain pen handwriting filling in temperature '14.5°C' and pulse '0 bpm', shaky handwritten notes in the remarks column, creased aged paper with moisture stains, authentic archival document scan.\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。 原稿要求写入画面的汉字、数字与物件标签应准确清晰，避免生成无关英文和伪字。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "3:4",
+        "images": [],
+        "assetId": "e25706d1-5cf2-4d0f-82d2-31e881901dd4"
+      }
+    },
+    {
+      "id": "v2-img-09a",
+      "type": "image",
+      "title": "IMG-09A｜“伪人陈宇”夜间老校门自拍（原图暗部版）",
+      "description": "第七部分 · 手机微信 00:15 突发推送。恐怖谷效应 · 伪人微笑；3:4。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "凌晨手机前置摄像头开闪光灯自拍，一名二十岁中国年轻男子站在生锈的老式铁校门前，闪光灯把他的脸照得死白，他露出极其僵硬诡异、嘴角几乎咧到耳根的恐怖微笑，眼神空洞直视镜头，脖子侧面有一圈青黑色勒痕，身后是漆黑浓雾中的老门卫室玻璃窗，夜间低画质噪点，恐怖谷伪人感\n\n构图和叙事：凌晨手机前置闪光灯自拍视角。一名二十岁出头的中国青年（陈宇）站在生锈的学校铁栅栏门前，闪光灯把他的脸照得惨白，他的嘴角以超出正常人体解剖学极限的幅度僵硬地咧向耳根，眼神空洞没有焦距，脖子左侧隐约可见一圈青黑色的勒痕，身后是漆黑一片的浓雾与门卫室暗窗。\n\nEnglish visual brief: Late-night smartphone front-camera flash selfie of a 20-year-old Chinese young man standing in front of a rusted iron school gate, harsh flash turning his skin dead pale, wearing an unnaturally wide rigid smile stretching almost to his ears, hollow unfocused eyes staring into the lens, a faint bluish-black ligature mark on the side of his neck, pitch-black fog and a dark guardhouse window behind him, uncanny valley doppelganger horror.\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "3:4",
+        "images": [],
+        "assetId": "25d15515-5ae9-4aec-919b-3e8ba26312df"
+      }
+    },
+    {
+      "id": "v2-img-09b",
+      "type": "image",
+      "title": "IMG-09B｜“伪人陈宇”夜间自拍（增强曝光高能版：窗贴十几张人脸）",
+      "description": "第七部分 · 点击“放大图片 / 调高亮度”触发。全屏高能惊吓 · 窗内群像；3:4。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "与夜间老校门青年自拍相同的构图，但画面暗部被强行提亮并充满冷绿高感光噪点，青年嘴角咧到耳根、脖子青黑勒痕清晰可见，在他身后的老门卫室玻璃窗内侧，密密麻麻贴满了十几张苍白、没有眼白的恐怖少年面孔，正透过玻璃死死盯着镜头，极度惊悚伪纪录片画面\n\n构图和叙事：与 IMG-09A 相同人物与动作，但画面暗部曝光被强行提亮。照片里根本没有月亮，浓雾深处的老门卫室玻璃窗内侧，密密麻麻地贴满了十几张苍白、没有眼白的少年脸庞，全都透过玻璃死死盯着镜头外的玩家。\n\nEnglish visual brief: Same composition as the late-night school gate selfie, shadows heavily brightened with cold greenish high-ISO noise, the young man's ear-to-ear grin and dark neck ligature mark clearly visible, and inside the guardhouse glass window behind him over a dozen pale teenage faces with completely black eyeless sockets are pressed tightly against the glass staring directly at the viewer, extreme analog horror.\n\n在输入自拍原图上做曝光差分。相机位置、画幅、表情、人物外形和铁门保持一致；只提高暗部曝光、加入窗内人脸。\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "3:4",
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "v2-img-09a"
+          }
+        ],
+        "assetId": "2e95f892-7795-40a3-bae4-b85b7b7ffdeb"
+      }
+    },
+    {
+      "id": "v2-img-10",
+      "type": "image",
+      "title": "IMG-10｜《1968年冬·北街九龙井修缮及镇煞秘约》毛笔档案扫描件",
+      "description": "第八部分 · 网页 06 医务室绝密档案一。1968年代毛笔文书 · 民俗契约；3:4。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "1968年中国泛黄红色竖排方格旧信纸扫描件，上面用黑色毛笔小楷书写着竖排古文契约，纸张严重受潮发黄，边缘沾有深褐色泥巴水渍，文末按着几个暗红色的手指印，真实历史密档扫描件质感\n\n构图和叙事：一张 1968 年冬季书写的竖排红色方格老信纸扫描件。上方用工整而略显局促的毛笔小楷写着《戊申年冬北街九龙井镇煞秘约》，纸页边缘有受潮霉斑与暗褐色泥水指印，末尾按着几个模糊的朱砂红手印。\n\nEnglish visual brief: Scanned 1968 vintage yellowed Chinese red-grid letter paper written vertically in neat black brush calligraphy, aged damp paper with dark brown mud stains along the edges, several faded crimson thumbprints stamped at the end of the text, authentic secret historical archive document scan.\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。 原稿要求写入画面的汉字、数字与物件标签应准确清晰，避免生成无关英文和伪字。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "3:4",
+        "images": [],
+        "assetId": "0988ba3e-033d-47a7-9670-791083197d8b"
+      }
+    },
+    {
+      "id": "v2-img-11",
+      "type": "image",
+      "title": "IMG-11｜赵弘远校医染血私人值班日记最后一页（2026-06-05 23:52）",
+      "description": "第八部分 · 网页 06 医务室绝密档案二。现场遗物 · 血迹与抓痕；4:3。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "旧木桌上摊开的一本老式横线笔记本内页特写，蓝色圆珠笔手写汉字日记，字迹越往下越潦草慌乱并在纸张中间突然中断，右下角大片鲜红带暗的血迹浸染了纸张，旁边还有带血的手指抓痕，昏暗台灯照明，悬疑恐怖现场证据摄影\n\n构图和叙事：摊开在旧木桌上的老式蓝色塑料皮笔记本内页特写，左上角圆珠笔写着日期“2026年6月5日 23:52”，蓝色圆珠笔字迹从工整迅速变得极度潦草颤抖，最后一句话写到一半戛然而止，纸页右下角染着一大片鲜红发暗的血迹以及几道带血的手指抓痕。\n\nEnglish visual brief: Close-up overhead photo of an open vintage lined notebook on an old wooden desk, blue ballpoint pen handwritten Chinese diary entries becoming increasingly frantic and shaky before abruptly stopping mid-sentence, a large dark crimson bloodstain soaking the bottom right corner with bloody fingernail scratch marks across the paper, dim desk lamp lighting, crime-scene evidence photography.\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。 原稿要求写入画面的汉字、数字与物件标签应准确清晰，避免生成无关英文和伪字。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "4:3",
+        "images": [],
+        "assetId": "43b99fea-1ade-46ab-aa8d-2e51ac282ec1"
+      }
+    },
+    {
+      "id": "v2-img-12",
+      "type": "image",
+      "title": "IMG-12｜1972届失踪学生陈文斌原始学籍卡（井底血书残页）",
+      "description": "第九部分 · 网页 07 校史档案总库后台。纸质卡片异变 · 渗出血字；3:4。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "严格竖图 3:4，纵向排版，纸页从上到下都有内容，严禁横向卡片或裁边。单张中国 1972 年学校原始《学生学籍登记卡》扫描图，泛黄受潮竖式硬卡纸，黑色油印线，档案正上方“学生学籍登记卡”，其下“1972 年”。中部左侧钢笔字准确写“姓名：陈文斌”和“学号：720419”，右上方钉一张黑白一寸少年证件照，不遮住文字。下半页是备注，印“提前保送”，湿漉漉的暗红字从纸背渗出“别让我的孙子留在这里……”。四边完整。Authentic old archival paper and handwriting, vertical full-page 3:4 portrait format, taller than wide. No background outside the page, no watermark, no unrelated text.",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "3:4",
+        "images": [],
+        "assetId": "f02035aa-2113-4f24-a4ad-d1e71e977354"
+      }
+    },
+    {
+      "id": "v2-img-13",
+      "type": "image",
+      "title": "IMG-13｜结局一画面：2026高考红底喜报与暗屏椅背后的黑泥少年",
+      "description": "第十部分 · 结局一《光荣榜上的新面孔》。双重反差 · 阴暗倒影惊吓；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "昏暗深夜房间里的电脑显示器特写，屏幕上显示着大红喜庆金字的学校高考喜报网页，但显示器黑色边框与旁边漆黑玻璃窗的微弱反光中，清晰倒映出一个站在电脑椅正后方的诡异少年轮廓，穿着1972年旧式蓝布褂，浑身滴着黑泥，双手搭在椅背上，极度惊悚的氛围感摄影\n\n构图和叙事：昏暗卧室里一台亮着屏幕的旧台式电脑显示器特写：屏幕里显示着大红底色、飘落金花的喜庆《罗山县高级中学2026高考喜报》网页；但在显示器深色边框与旁边漆黑窗户的反光倒影中，清晰映出一个穿 1972 年旧式蓝布褂、浑身滴着黑泥的少年正站在椅子正后方，双手搭在空椅背上。\n\nEnglish visual brief: Close-up of a desktop computer monitor in a pitch-dark bedroom at night, the screen displays a bright red and gold celebratory Chinese high school exam honor roll webpage, while in the dark bezel reflection and adjacent black window glass stands the ghostly reflection of a teenage boy right behind the desk chair wearing a 1972 vintage blue cotton jacket dripping with black mud, hands resting on the chair back, chilling horror photography.\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。 原稿要求写入画面的汉字、数字与物件标签应准确清晰，避免生成无关英文和伪字。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "f7162e13-cf4a-4d44-9d04-ef66b97ffdb3"
+      }
+    },
+    {
+      "id": "v2-img-14",
+      "type": "image",
+      "title": "IMG-14｜结局二画面：凌晨四点半北街雾中早点摊第一视角",
+      "description": "第十部分 · 结局二《热气腾腾的大肠汤》。第一视角 · 民俗恐怖谷；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "第一人称视角坐在凌晨四点半浓雾笼罩的中国老街路边早点摊木桌前，头顶一盏昏黄白炽灯泡，桌面上放着一碗盛满黑泥与泡烂旧试卷碎纸的瓷碗，木桌对面坐着一个嘴角僵硬咧到耳根、脖子侧面有青黑色勒痕的年轻男子，背景深处早点摊老板娘背对镜头僵硬站立，阴冷诡异的中式民俗恐怖画面\n\n构图和叙事：第一人称餐桌视角。凌晨四点半浓雾弥漫的县城老街路边早点摊，一盏昏黄白炽灯泡悬在半空。木桌对面坐着嘴角咧到耳根、脖子侧面裂开一道暗红缝隙的“陈宇”，正用筷子夹起一条蠕动的红线；眼前破瓷碗里盛着黑泥与泡烂的旧试卷碎纸，背景里老板娘背对镜头一动不动。\n\nEnglish visual brief: First-person POV seated at a wooden table at a foggy old Chinese street breakfast stall at 4:30 AM under a dim yellow hanging bulb, on the table sits a porcelain bowl filled with black mud and soggy shredded exam paper, across the table sits a young man with an unnatural ear-to-ear grin and a dark ligature mark cracking open on his neck, in the foggy background the stall owner stands motionless with her back turned, eerie Chinese folk horror.\n\n输入图仅用作同一成年角色陈宇的相貌参考，重新制作凌晨早点摊第一人称画面，不复用校门或自拍构图。\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "v2-img-09a"
+          }
+        ],
+        "assetId": "33e763ae-10a3-4acc-9caa-2fb9a1841c53"
+      }
+    },
+    {
+      "id": "v2-img-15",
+      "type": "image",
+      "title": "IMG-15｜结局三画面：九龙井底无尽阶梯教室与千人回头早自习",
+      "description": "第十部分 · 结局三《地下早自习》。幽闭空间 · 群体扭曲惊悚；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "独立的 16:9 宽银幕电影静帧，写实中式民俗灵异电影，无字无水印。镜头从南河南废弃老校区的九龙古井井口直俯拍。一束惨白的手电筒光穿过近景黑苔青砖圆井口，却在地下照出深不见底的苏式阶梯教室。老双人课桌一排排往黑板延伸，消失在幽暗处；教室里数百个穿1972年深蓝旧布褂、满身湿黑泥的亡灵学生，躯干齐刷刷朝向前方，脸却不约而同朝后、仰望井口镜头，眼部笼罩在如黑洞般的深阴影里。整幅照片的重心是井口、离奇无尽的空间与回头的群体；冷青黑、粗粝35mm胶片与受潮木桌。不出现创口、血液或可见伤害，恐怖来自光影、逆向视线和无法逃离的空间。Single cinematic landscape frame, exact 16:9, not portrait, not a grid.",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "86a74403-674f-46c6-b1b4-194508875b7f"
+      }
+    },
+    {
+      "id": "v2-img-16a",
+      "type": "image",
+      "title": "IMG-16A｜结局四彩蛋一：1972届毕业照面部被替换为陈宇僵硬笑脸",
+      "description": "第十部分 · 结局四《云覆灵山，大雾未散》最终彩蛋。细思极恐 · 历史篡改；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "1972年中国高中黑白集体毕业照扫描件，三排穿着1970年代旧校服的学生合影，唯独第一排最左边一个男生的面孔呈现出清晰的黑白照片质感，是一张带着诡异僵硬微笑的现代二十岁青年面孔，与周围泛黄模糊的1972年面孔形成诡异反差，细思极恐的灵异老照片\n\n构图和叙事：与 IMG-06 相同的 1972 届“罗山五七中学”黑白毕业照，但第一排最左边原本被红墨水涂黑的位置上，红墨水已经消失，取而代之的是一张黑白颗粒化的现代青年“陈宇”面孔，正带着与周围 1972 年学生格格不入的僵硬诡异微笑直视镜头。\n\nEnglish visual brief: Scanned 1972 black-and-white Chinese high school graduation group photo of students in 1970s uniforms, except on the far left of the front row where a modern 20-year-old young man's face appears in crisp monochrome wearing an eerie rigid smile, sharply contrasting with the faded 1972 faces around him, unsettling paranormal photograph.\n\n以第一张参考为同一幅毕业照原件，精确保留其他同学、服装、背景、日期和底部题字。只清除前排最左侧男生脸上的红墨并换成第二张参考中成年陈宇的面孔，面部转换为同相纸黑白风格。\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。 原稿要求写入画面的汉字、数字与物件标签应准确清晰，避免生成无关英文和伪字。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "v2-img-06"
+          },
+          {
+            "type": "node",
+            "nodeId": "v2-img-09a"
+          }
+        ],
+        "assetId": "13fb555f-5b0b-49a8-b86a-46a2bf204ebd"
+      }
+    },
+    {
+      "id": "v2-img-16b",
+      "type": "image",
+      "title": "IMG-16B｜结局四彩蛋二：罗山灵山主峰黑云覆顶大雾红色预警实景",
+      "description": "第十部分 · 结局四气象台红色预警新闻配图。地方民俗谚语 · 宿命余韵；16:9。第二份 Word 文档编号对应的独立出图。",
+      "data": {
+        "prompt": "清晨时分远眺中国南方青山主峰的新闻纪实摄影，山脚下的小县城与河流微亮，但主峰山顶却被一团厚重如墨、低矮压抑的漆黑云团完全覆盖，山腰浓白色的山雾正像潮水一样顺着山谷向山脚县城倒灌蔓延，压抑阴沉的天气奇观，新闻报道配图质感\n\n构图和叙事：清晨时分远眺河南罗山西南灵山山脉的写实新闻摄影。山脚下的县城与竹竿河岸刚刚泛起微弱晨光，但灵山主峰顶上却死死扣着一团厚重如墨、翻滚压抑的漆黑积雨云（印证“灵山云气覆顶必雨”民谚），山腰处白雾如瀑布般顺着山谷向县城方向倒灌。\n\nEnglish visual brief: Early morning news documentary photograph looking toward a green mountain peak in southern Henan, the small county town and river at the foot are dimly lit at dawn, while the mountain summit is completely capped by a thick, ink-black, oppressive storm cloud, dense white mountain fog cascading down the valley toward the town below, ominous weather phenomenon, realistic photojournalism.\n\n输出为一张独立成品，不分格，不做对比拼图。保留指定时代、取景和物件，不添加水印或与原稿无关的排版。 排除二次元、CG、赛博霓虹、现代摩天楼、磨皮与商业摄影质感。",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "55ac622f-5349-42b6-94c1-e62219167539"
+      }
+    },
+    {
+      "id": "v2-final-folder",
+      "type": "file",
+      "title": "交付文件夹｜39 张按文档画幅的 WebP",
+      "description": "逐编号定名，含尺寸索引与原图对应关系。所有独立生成节点继续展示各自原图。",
+      "data": {
+        "path": "assets/files/luogao-v2",
+        "directory": true
+      }
+    },
+    {
+      "id": "v2-final-zip",
+      "type": "file",
+      "title": "下载整套｜罗高篇 39 张图片",
+      "description": "19 张 BG + 20 张 IMG；含全部最终 WebP 与清单。",
+      "data": {
+        "path": "assets/files/luogao-v2-images.zip"
+      }
+    }
+  ],
+  "edges": []
+}

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "nodes": {
+    "start": {
+      "x": 80,
+      "y": 180
+    },
+    "qiandu": {
+      "x": 560,
+      "y": 180
+    },
+    "campus": {
+      "x": 1520,
+      "y": 500
+    },
+    "campus-map": {
+      "x": 80,
+      "y": 820
+    },
+    "bbs": {
+      "x": 560,
+      "y": 820
+    },
+    "soup-shop": {
+      "x": 1040,
+      "y": 820
+    },
+    "qiwen": {
+      "x": 1520,
+      "y": 820
+    },
+    "midnight-wechat": {
+      "x": 80,
+      "y": 1140
+    },
+    "infirmary": {
+      "x": 560,
+      "y": 1140
+    },
+    "student-archive": {
+      "x": 1040,
+      "y": 1140
+    },
+    "archive-intrusion": {
+      "x": 1520,
+      "y": 1140
+    },
+    "terminal": {
+      "x": 1040,
+      "y": 180
+    },
+    "ending-honor": {
+      "x": 1520,
+      "y": 180
+    },
+    "ending-soup": {
+      "x": 80,
+      "y": 500
+    },
+    "ending-well": {
+      "x": 560,
+      "y": 500
+    },
+    "ending-rescue": {
+      "x": 1040,
+      "y": 500
+    }
+  },
+  "viewport": {
+    "x": 21.83810150961608,
+    "y": 150.06703574284836,
+    "zoom": 0.6644242073291097
+  },
+  "view": "canvas"
+}

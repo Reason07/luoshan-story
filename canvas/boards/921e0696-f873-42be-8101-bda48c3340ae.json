@@ -1,0 +1,417 @@
+{
+  "version": 1,
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "nodes": [
+    {
+      "id": "design",
+      "type": "document",
+      "data": {
+        "documentId": "luogao-design"
+      }
+    },
+    {
+      "id": "desktop",
+      "type": "image",
+      "data": {
+        "prompt": "Full bleed cinematic photography, late night in a dark bedroom in a small old Chinese county town in southern Henan, looking through a window with sharply visible fine rain droplets and mist. Beyond it on the far right, a lonely sodium orange streetlight illuminates dense teal fog and a barely visible alley, faded 1960s brick school rooftops. Left half very dark with cooler deep desaturated teal grey, unlit and quiet but softly textured. Subtle 35mm grain and lens softness, atmospheric East Asian analog horror, grounded realism, deep ink-like shadows but retain visible fog and texture. No people, no writing, no logos, no frames, no graphics. Designed as game desktop full bleeding wallpaper.",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "16:9",
+        "images": [],
+        "assetId": "c9be16b5-71d4-4dc6-8a6f-84e07d7eca7e"
+      },
+      "title": "制作资产｜雨夜北街 · 桌面底图"
+    },
+    {
+      "id": "campus-sheet",
+      "type": "image",
+      "data": {
+        "prompt": "A strict 3 columns by 2 rows contact sheet of 6 separate photoreal wide Chinese folk horror environment frames. Equal 3x2 grid, hard straight cuts exactly at 1/3 and 2/3 width and 1/2 height, no borders, no margins, no writing or labels. Dark desaturated petrol-green tones, rain and fog, analog documentary grain, southern Henan small county historical school. Top left 1958 rusty wrought-iron school gate with small guardhouse window and a dim light; top middle three-story Soviet-style faded red brick Chinese school building with eastern third floor green window; top right abandoned large cinder running track with plane trees in dense fog. Bottom left old library room with dusty string bound books and newspaper shelves; bottom middle brick infirmary corridor with peeling off-white paint and muted dark green dado; bottom right bare weeds behind a laboratory building encircling a low circular stone well with stone millstone lid and faded red cloth. All six are different fixed views, natural realistic photography.",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "3:2",
+        "images": [],
+        "assetId": "45434c66-13b7-4b62-a89c-c1decda68e9c"
+      },
+      "title": "制作母图｜北街校区六景"
+    },
+    {
+      "id": "evidence-sheet",
+      "type": "image",
+      "data": {
+        "prompt": "Strict 3 columns x 2 rows contact sheet of SIX separate equally sized wide Chinese horror found photographs, exact hard cuts at 1/3,2/3 horizontally and 1/2 vertically, no gutters, no text or labels, archival analog photographic realism. Top-left: motion blur night phone photo of fog-obscured red brick 3-story Chinese school with just one eerie green window. Top-middle: dim abandoned school corridor in fog, peeling concrete wall left with faded traces of red paint and a rectangular dirty glass window at far right, eye level from hall. Top-right: large covered stone well alone in weeds, circular mottled bluestone millstone lid with faded red cloth, flashlight beam. Bottom-left: scanned 1972 rural Chinese school black-and-white graduation group portrait, vintage cotton jackets, 3 neat rows, front-row leftmost person clearly visible, paper edges cropped. Bottom-middle: food photo of a bowl of traditional Henan pork intestine and tofu soup, bright red chili oil, chives, old wooden table under warm light. Bottom-right: almost black photo of bowl of murky dark red muddy broth, strands, three old grain ration slips on the wooden table, restrained non-graphic horror.",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "3:2",
+        "images": [],
+        "assetId": "3af544bc-163f-49b3-93ae-f201b4786804"
+      },
+      "title": "制作母图｜原始照片与物证"
+    },
+    {
+      "id": "ending-sheet",
+      "type": "image",
+      "data": {
+        "prompt": "Strict contact sheet with 3 equal columns and 2 equal rows of wide photographic Chinese folk horror stills, exactly 6 equal cells with hard straight cuts, no borders, no margins, no writing. Southern Henan county. Top-left: fog completely swallowing old black iron school gate, vintage CCTV perspective, muted green. Top-middle: reflection in switched-off CRT monitor with a shadow of a muddy figure behind a chair, nearly black and rust red. Top-right: fogbound 4:30am old alley breakfast street stall with single dim tungsten bulb, bowl on wooden table in foreground, empty spaces. Bottom-left: unreal abandoned Soviet-style tiered classroom inside a well, hundreds of quiet shadowed students sitting unnaturally still in rows, single white flashlight beam, immense architectural depth, no physical injury. Bottom-middle: red and blue emergency rescue lights reflecting in a river in predawn fog, wide riverbank morning documentary still with no vehicles in foreground. Bottom-right: an oppressive ink-black storm cloud sits right on top of a mountain with white mist pouring down into a riverside small town at dawn. Moody analog documentary visual continuity.",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "2K",
+        "aspectRatio": "3:2",
+        "images": [],
+        "assetId": "faed56d6-6f9f-4974-9bbb-36650b55aa15"
+      },
+      "title": "制作母图｜终局、沉井与清晨预警"
+    },
+    {
+      "id": "selfie",
+      "type": "image",
+      "data": {
+        "prompt": "Uncanny real phone selfie at night in severe close fog, rural Chinese county school rusty gate circa 1958. Center foreground an early twenties Chinese male with short dark hair and plain dark jacket, rigid uneasy half smile, thin red sewing thread line just visible along the side of his neck, no wounds and no blood. In a dim guardhouse window over his right shoulder, numerous pale blurry face-shaped reflections trapped in the glass. Bizarre documentary horror photograph, faded teal-blacks and frost, grainy, underexposed but faces and gate visible enough to examine. No text, labels, watermarks or borders.",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "resolution": "1K",
+        "aspectRatio": "3:2",
+        "images": [],
+        "assetId": "bf3f1a98-3175-440e-8ba5-e6022884a780"
+      },
+      "title": "制作资产｜00:15 北街自拍高曝光母图"
+    },
+    {
+      "id": "luogao-bell",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-bell",
+        "mediaType": "audio"
+      },
+      "title": "音效 / 变调的上课铃",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-breakfast",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-breakfast",
+        "mediaType": "image"
+      },
+      "title": "IMG-14 / 雾里的早点摊",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-building",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-building",
+        "mediaType": "image"
+      },
+      "title": "BG-04・08 / 红砖教学楼",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-cctv",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-cctv",
+        "mediaType": "image"
+      },
+      "title": "BG-02・16 / 校门大雾监控",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-class-altered",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-class-altered",
+        "mediaType": "image"
+      },
+      "title": "IMG-16A / 毕业照替换差分",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-class-redacted",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-class-redacted",
+        "mediaType": "image"
+      },
+      "title": "IMG-06 / 1972 届毕业照红墨版",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-classroom",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-classroom",
+        "mediaType": "image"
+      },
+      "title": "IMG-15 / 井底早自习",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-clinic",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-clinic",
+        "mediaType": "image"
+      },
+      "title": "BG-11 / 医务室",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-desktop",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-desktop",
+        "mediaType": "image"
+      },
+      "title": "BG-01 / 雨窗桌面",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-gate",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-gate",
+        "mediaType": "image"
+      },
+      "title": "BG-07 / 老校门",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-hallway-revealed",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-hallway-revealed",
+        "mediaType": "image"
+      },
+      "title": "IMG-02B / 玻璃窗曝光差分",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-hallway",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-hallway",
+        "mediaType": "image"
+      },
+      "title": "IMG-02A / 朋友圈走廊原片",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-library",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-library",
+        "mediaType": "image"
+      },
+      "title": "BG-10 / 老图书室",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-mountain",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-mountain",
+        "mediaType": "image"
+      },
+      "title": "IMG-16B / 灵山红色预警",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-night-school",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-night-school",
+        "mediaType": "image"
+      },
+      "title": "IMG-01 / 微信夜间老教学楼",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-notice",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-notice",
+        "mediaType": "audio"
+      },
+      "title": "音效 / 微信提示",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-reflection",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-reflection",
+        "mediaType": "image"
+      },
+      "title": "IMG-13 / 暗屏倒影",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-rescue",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-rescue",
+        "mediaType": "image"
+      },
+      "title": "BG-18 / 清晨救援",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-selfie-dark",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-selfie-dark",
+        "mediaType": "image"
+      },
+      "title": "IMG-09A / 北街自拍原片",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-selfie",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-selfie",
+        "mediaType": "image"
+      },
+      "title": "IMG-09B / 北街自拍增强版",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-siren",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-siren",
+        "mediaType": "audio"
+      },
+      "title": "音效 / 模拟救援警笛",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-soup-dark",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-soup-dark",
+        "mediaType": "image"
+      },
+      "title": "IMG-07B / 汤碗异变",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-soup",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-soup",
+        "mediaType": "image"
+      },
+      "title": "IMG-07A / 正宗大肠汤",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-static",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-static",
+        "mediaType": "audio"
+      },
+      "title": "音效 / 电流",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-stone-well",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-stone-well",
+        "mediaType": "image"
+      },
+      "title": "IMG-05 / 九龙井盖",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-strings",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-strings",
+        "mediaType": "audio"
+      },
+      "title": "音效 / 老网页弦声模拟",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-track",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-track",
+        "mediaType": "image"
+      },
+      "title": "BG-09 / 煤渣操场",
+      "description": "运行时成品"
+    },
+    {
+      "id": "luogao-yard",
+      "type": "asset",
+      "data": {
+        "assetId": "luogao-yard",
+        "mediaType": "image"
+      },
+      "title": "BG-12 / 实验楼后院",
+      "description": "运行时成品"
+    },
+    {
+      "id": "north-street-theme",
+      "title": "制作资产｜北街过子夜 · 循环 BGM",
+      "type": "asset",
+      "data": {
+        "assetId": "north-street-theme",
+        "mediaType": "audio"
+      }
+    },
+    {
+      "id": "wechat-2341",
+      "type": "asset",
+      "title": "制作资产｜23:41 · 陈宇的微信语音",
+      "description": "12 秒，井盖、风声与指甲刮擦；微信初始界面的可回放语音。",
+      "data": {
+        "assetId": "wechat-2341",
+        "mediaType": "audio"
+      }
+    },
+    {
+      "id": "well-backup",
+      "type": "asset",
+      "title": "制作资产｜北街井口 · 最后 15 秒",
+      "description": "医务室云端备份。四个可跳转时码，复现坠井、石盘合拢和伪人学话。",
+      "data": {
+        "assetId": "well-backup",
+        "mediaType": "audio"
+      }
+    },
+    {
+      "id": "hospital-0600",
+      "type": "asset",
+      "title": "制作资产｜06:00 · 陈宇的医院语音",
+      "description": "救援新闻后的最终来信。由本地语音重建并附剧本转写。",
+      "data": {
+        "assetId": "hospital-0600",
+        "mediaType": "audio"
+      }
+    }
+  ],
+  "edges": [],
+  "id": "921e0696-f873-42be-8101-bda48c3340ae"
+}

@@ -1,0 +1,392 @@
+[
+  {
+    "id": "BG-01",
+    "title": "玩家电脑桌面与模拟浏览器全局底层背景（深夜卧室暗光环境）",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "BG-01.webp",
+    "original": "assets/imported/output-9.png",
+    "canvasAssetId": "95ff2f04-ac53-45ca-85f7-6d9c0961585b"
+  },
+  {
+    "id": "BG-02",
+    "title": "模拟手机端：陈宇微信聊天背景壁纸（大雾封山预警夜）",
+    "aspectRatio": "9:16",
+    "width": 936,
+    "height": 1664,
+    "file": "BG-02.webp",
+    "original": "assets/imported/output-7.png",
+    "canvasAssetId": "ea8df7fd-f015-40f0-ae85-ab5d48a822b7"
+  },
+  {
+    "id": "BG-03",
+    "title": "网页 01《千度一下》复古网页浅灰网格与微噪点底纹",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "BG-03.webp",
+    "original": "assets/imported/output-11.png",
+    "canvasAssetId": "e992015d-6a0e-4200-9c99-3cac592dddd5"
+  },
+  {
+    "id": "BG-04",
+    "title": "网页 02《罗山高中 2006 校园网》顶部横幅（Banner）背景图",
+    "aspectRatio": "16:9",
+    "width": 1280,
+    "height": 720,
+    "file": "BG-04.webp",
+    "original": "assets/imported/output-8.png",
+    "canvasAssetId": "e0793776-baa0-45ab-b24d-af92a73e018b"
+  },
+  {
+    "id": "BG-05",
+    "title": "网页 03《天涯怀旧版 BBS》2009年论坛淡青蓝背景底图",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "BG-05.webp",
+    "original": "assets/imported/output-6.png",
+    "canvasAssetId": "2f12c66d-812e-4ee5-84be-a39bd12d8273"
+  },
+  {
+    "id": "BG-06A",
+    "title": "网页 04《老刘头大肠汤官网》2004 土味大红大绿喜庆背景（常态）",
+    "aspectRatio": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "file": "BG-06A.webp",
+    "original": "assets/imported/output-10.png",
+    "canvasAssetId": "0cc82fd3-16a3-4c0d-b5cf-94e783bb1121"
+  },
+  {
+    "id": "BG-06B",
+    "title": "网页 04《老刘头大肠汤官网》黑化异变背景（阴森黑红泥浆暗纹）",
+    "aspectRatio": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "file": "BG-06B.webp",
+    "original": "assets/imported/output-21.png",
+    "canvasAssetId": "01909d23-53fc-4985-8ffb-614fdf422afc"
+  },
+  {
+    "id": "BG-07",
+    "title": "平面图点位①背景：1958年北街老校门与狭小门卫室实景",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "BG-07.webp",
+    "original": "assets/imported/output-20.png",
+    "canvasAssetId": "99c02dee-83f3-4415-b021-41582491af32"
+  },
+  {
+    "id": "BG-08",
+    "title": "平面图点位②背景：苏式红砖老教学楼与木质楼梯走廊",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "BG-08.webp",
+    "original": "assets/imported/output-19.png",
+    "canvasAssetId": "aa99952c-03ca-4466-9185-806b2cecd2d3"
+  },
+  {
+    "id": "BG-09",
+    "title": "平面图点位③背景：66亩老校区煤渣大操场与法国梧桐",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "BG-09.webp",
+    "original": "assets/imported/output-18.png",
+    "canvasAssetId": "5403c313-5120-4699-a968-3c75f806ec05"
+  },
+  {
+    "id": "BG-10",
+    "title": "平面图点位④背景：老图书室与《罗山县志》线装专架",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "BG-10.webp",
+    "original": "assets/imported/output-17.png",
+    "canvasAssetId": "4290b400-8b84-4475-847b-07ec500a2a6e"
+  },
+  {
+    "id": "BG-11",
+    "title": "平面图点位⑤背景：老校区医务室砖砌平房与暗绿墙裙",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "BG-11.webp",
+    "original": "assets/imported/output-16.png",
+    "canvasAssetId": "e254cbbd-251c-488b-bf6d-16c801f6edfe"
+  },
+  {
+    "id": "BG-12",
+    "title": "平面图点位⑥背景：实验楼后院荒坡与雾气缭绕的北端禁地",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "BG-12.webp",
+    "original": "assets/imported/output-15.png",
+    "canvasAssetId": "328df4d4-10fa-4aae-98c4-fa653693f157"
+  },
+  {
+    "id": "BG-13",
+    "title": "网页 05《七闻论坛》暗夜老校史馆胶片纹理背景",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "BG-13.webp",
+    "original": "assets/imported/output-14.png",
+    "canvasAssetId": "f322bb34-66eb-4e10-986e-171dc8a816c1"
+  },
+  {
+    "id": "BG-14",
+    "title": "网页 06《北街老校区医务室旧档库》泛黄受潮牛皮纸档案桌面背景",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "BG-14.webp",
+    "original": "assets/imported/output-28.png",
+    "canvasAssetId": "8d83d869-19fc-4178-8184-e423d2d17d02"
+  },
+  {
+    "id": "BG-15",
+    "title": "网页 07《第四面墙入侵》渗血老式显示器与黑泥水渍屏背景",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "BG-15.webp",
+    "original": "assets/imported/output-24.png",
+    "canvasAssetId": "f46510dc-2fe4-4156-a75c-76c19fd90d6f"
+  },
+  {
+    "id": "BG-16",
+    "title": "网页 08《终局抉择终端》大雾吞没北街老校门实时监控画面背景",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "BG-16.webp",
+    "original": "assets/imported/output-25.png",
+    "canvasAssetId": "08586536-5506-4a57-b4a0-aac034596a5a"
+  },
+  {
+    "id": "BG-17",
+    "title": "结局一 / 二 / 三 通用终局暗黑浓雾与枯井深渊氛围背景",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "BG-17.webp",
+    "original": "assets/imported/output-23.png",
+    "canvasAssetId": "b9b80cd3-86de-4aab-af03-2a2c75f3a5c2"
+  },
+  {
+    "id": "BG-18",
+    "title": "结局四《云覆灵山，大雾未散》清晨竹竿河与红蓝警灯雾景背景",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "BG-18.webp",
+    "original": "assets/imported/output-27.png",
+    "canvasAssetId": "d72580cb-2523-491b-a74d-c94204eebcb2"
+  },
+  {
+    "id": "IMG-01",
+    "title": "陈宇微信现场照：模糊的夜间老教学楼与门卫室",
+    "aspectRatio": "3:4",
+    "width": 813,
+    "height": 1084,
+    "file": "IMG-01.webp",
+    "original": "assets/imported/output-26.png",
+    "canvasAssetId": "ef88fa2a-551f-49f3-a3e0-54453c6828b3"
+  },
+  {
+    "id": "IMG-02A",
+    "title": "陈宇朋友圈配图（正常态）：老教学楼走廊与褪色红字校训",
+    "aspectRatio": "4:3",
+    "width": 1448,
+    "height": 1086,
+    "file": "IMG-02A.webp",
+    "original": "assets/imported/output-13.png",
+    "canvasAssetId": "53817d1b-c9ea-43fa-8925-532476b69dc8"
+  },
+  {
+    "id": "IMG-02B",
+    "title": "陈宇朋友圈配图（提亮高能差分）：玻璃窗内侧的无五官人脸",
+    "aspectRatio": "4:3",
+    "width": 1448,
+    "height": 1086,
+    "file": "IMG-02B.webp",
+    "original": "assets/imported/output-29.png",
+    "canvasAssetId": "0a155848-5ada-4e4d-9b67-d35f04a5ad35"
+  },
+  {
+    "id": "IMG-03",
+    "title": "千度一下 2006 复古门户网站像素 Logo",
+    "aspectRatio": "16:9",
+    "width": 1536,
+    "height": 864,
+    "file": "IMG-03.webp",
+    "original": "assets/imported/output-22.png",
+    "canvasAssetId": "be5ec95a-3310-4133-ac33-33c209fb4cf9"
+  },
+  {
+    "id": "IMG-04",
+    "title": "《罗山高中北街66亩老校区交互平面导览图》",
+    "aspectRatio": "4:3",
+    "width": 1536,
+    "height": 1152,
+    "file": "IMG-04.webp",
+    "original": "assets/imported/output-36.png",
+    "canvasAssetId": "72e5935d-0429-4ffa-aae0-1b2d0c06b55c"
+  },
+  {
+    "id": "IMG-05",
+    "title": "实验楼后院 · 封存九龙古井特写",
+    "aspectRatio": "4:3",
+    "width": 1364,
+    "height": 1023,
+    "file": "IMG-05.webp",
+    "original": "assets/imported/output-35.png",
+    "canvasAssetId": "00d66ac3-b805-4189-bd32-3ce2b51dee4f"
+  },
+  {
+    "id": "IMG-06",
+    "title": "1972届“罗山五七中学”高二（3）班黑白毕业照（红墨水涂脸版）",
+    "aspectRatio": "16:9",
+    "width": 1824,
+    "height": 1026,
+    "file": "IMG-06.webp",
+    "original": "assets/imported/output-37.png",
+    "canvasAssetId": "9625d354-b4e4-4ed8-891a-a21f32f41318"
+  },
+  {
+    "id": "IMG-07A",
+    "title": "北街老刘头大肠汤宣传照（2004 网页常态）",
+    "aspectRatio": "4:3",
+    "width": 1448,
+    "height": 1086,
+    "file": "IMG-07A.webp",
+    "original": "assets/imported/output-31.png",
+    "canvasAssetId": "34cce83d-779d-4cfc-b291-c95ff2d64904"
+  },
+  {
+    "id": "IMG-07B",
+    "title": "网页异变黑化图：黑泥头发汤碗与 1959 年作废粮票",
+    "aspectRatio": "4:3",
+    "width": 1448,
+    "height": 1086,
+    "file": "IMG-07B.webp",
+    "original": "assets/imported/output-38.png",
+    "canvasAssetId": "0775990b-5bc3-453b-9e0a-12a8c0315162"
+  },
+  {
+    "id": "IMG-08",
+    "title": "1972届陈文斌异常体检表扫描件（体温 14.5℃ / 脉搏 0）",
+    "aspectRatio": "3:4",
+    "width": 1104,
+    "height": 1472,
+    "file": "IMG-08.webp",
+    "original": "assets/imported/output-33.png",
+    "canvasAssetId": "e25706d1-5cf2-4d0f-82d2-31e881901dd4"
+  },
+  {
+    "id": "IMG-09A",
+    "title": "“伪人陈宇”夜间老校门自拍（原图暗部版）",
+    "aspectRatio": "3:4",
+    "width": 1086,
+    "height": 1448,
+    "file": "IMG-09A.webp",
+    "original": "assets/imported/output-12.png",
+    "canvasAssetId": "25d15515-5ae9-4aec-919b-3e8ba26312df"
+  },
+  {
+    "id": "IMG-09B",
+    "title": "“伪人陈宇”夜间自拍（增强曝光高能版：窗贴十几张人脸）",
+    "aspectRatio": "3:4",
+    "width": 1086,
+    "height": 1448,
+    "file": "IMG-09B.webp",
+    "original": "assets/imported/output-30.png",
+    "canvasAssetId": "2e95f892-7795-40a3-bae4-b85b7b7ffdeb"
+  },
+  {
+    "id": "IMG-10",
+    "title": "《1968年冬·北街九龙井修缮及镇煞秘约》毛笔档案扫描件",
+    "aspectRatio": "3:4",
+    "width": 1140,
+    "height": 1520,
+    "file": "IMG-10.webp",
+    "original": "assets/imported/output-34.png",
+    "canvasAssetId": "0988ba3e-033d-47a7-9670-791083197d8b"
+  },
+  {
+    "id": "IMG-11",
+    "title": "赵弘远校医染血私人值班日记最后一页（2026-06-05 23:52）",
+    "aspectRatio": "4:3",
+    "width": 1448,
+    "height": 1086,
+    "file": "IMG-11.webp",
+    "original": "assets/imported/output-32.png",
+    "canvasAssetId": "43b99fea-1ade-46ab-aa8d-2e51ac282ec1"
+  },
+  {
+    "id": "IMG-12",
+    "title": "1972届失踪学生陈文斌原始学籍卡（井底血书残页）",
+    "aspectRatio": "3:4",
+    "width": 1086,
+    "height": 1448,
+    "file": "IMG-12.webp",
+    "original": "assets/imported/output-45.png",
+    "canvasAssetId": "f02035aa-2113-4f24-a4ad-d1e71e977354"
+  },
+  {
+    "id": "IMG-13",
+    "title": "结局一画面：2026高考红底喜报与暗屏椅背后的黑泥少年",
+    "aspectRatio": "16:9",
+    "width": 1536,
+    "height": 864,
+    "file": "IMG-13.webp",
+    "original": "assets/imported/output-41.png",
+    "canvasAssetId": "f7162e13-cf4a-4d44-9d04-ef66b97ffdb3"
+  },
+  {
+    "id": "IMG-14",
+    "title": "结局二画面：凌晨四点半北街雾中早点摊第一视角",
+    "aspectRatio": "16:9",
+    "width": 1536,
+    "height": 864,
+    "file": "IMG-14.webp",
+    "original": "assets/imported/output-42.png",
+    "canvasAssetId": "33e763ae-10a3-4acc-9caa-2fb9a1841c53"
+  },
+  {
+    "id": "IMG-15",
+    "title": "结局三画面：九龙井底无尽阶梯教室与千人回头早自习",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "IMG-15.webp",
+    "original": "assets/imported/output-44.png",
+    "canvasAssetId": "86a74403-674f-46c6-b1b4-194508875b7f"
+  },
+  {
+    "id": "IMG-16A",
+    "title": "结局四彩蛋一：1972届毕业照面部被替换为陈宇僵硬笑脸",
+    "aspectRatio": "16:9",
+    "width": 1824,
+    "height": 1026,
+    "file": "IMG-16A.webp",
+    "original": "assets/imported/output-43.png",
+    "canvasAssetId": "13fb555f-5b0b-49a8-b86a-46a2bf204ebd"
+  },
+  {
+    "id": "IMG-16B",
+    "title": "结局四彩蛋二：罗山灵山主峰黑云覆顶大雾红色预警实景",
+    "aspectRatio": "16:9",
+    "width": 1664,
+    "height": 936,
+    "file": "IMG-16B.webp",
+    "original": "assets/imported/output-40.png",
+    "canvasAssetId": "55ac622f-5349-42b6-94c1-e62219167539"
+  }
+]

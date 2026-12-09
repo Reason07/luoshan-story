@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "boards": [
+    {
+      "id": "921e0696-f873-42be-8101-bda48c3340ae",
+      "name": "邺山彼处 · 罗高篇｜案件与美术"
+    },
+    {
+      "id": "luogao-v2-image-set",
+      "name": "罗高篇｜第二份文档逐条出图（39 张）"
+    }
+  ],
+  "documents": [
+    {
+      "id": "luogao-design",
+      "title": "罗高篇｜开发与美术索引"
+    }
+  ],
+  "mainDocumentId": "luogao-design"
+}

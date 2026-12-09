@@ -1,0 +1,1267 @@
+{
+  "version": 1,
+  "title": "邺山彼处 · 罗高篇",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "entryNodeId": "start",
+  "initialState": {
+    "observer": "访客008942",
+    "clues": [],
+    "forumOpen": false,
+    "clinicOpen": false,
+    "recordOpen": false,
+    "revoked": false,
+    "fakeMessage": false,
+    "phoneTab": "chat"
+  },
+  "assets": {
+    "bell": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/bell.wav"
+      }
+    },
+    "breakfast": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-14.webp"
+      }
+    },
+    "building": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-08.webp"
+      }
+    },
+    "cctv": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-16.webp"
+      }
+    },
+    "class-altered": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-16A.webp"
+      }
+    },
+    "class-redacted": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-06.webp"
+      }
+    },
+    "classroom": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-15.webp"
+      }
+    },
+    "clinic": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-11.webp"
+      }
+    },
+    "desktop": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-01.webp"
+      }
+    },
+    "gate": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-07.webp"
+      }
+    },
+    "hallway-revealed": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-02B.webp"
+      }
+    },
+    "hallway": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-02A.webp"
+      }
+    },
+    "library": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-10.webp"
+      }
+    },
+    "mountain": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-16B.webp"
+      }
+    },
+    "night-school": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-01.webp"
+      }
+    },
+    "notice": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/notice.wav"
+      }
+    },
+    "reflection": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-13.webp"
+      }
+    },
+    "rescue": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-18.webp"
+      }
+    },
+    "selfie-dark": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-09A.webp"
+      }
+    },
+    "selfie": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-09B.webp"
+      }
+    },
+    "siren": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/siren.wav"
+      }
+    },
+    "soup-dark": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-07B.webp"
+      }
+    },
+    "soup": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-07A.webp"
+      }
+    },
+    "static": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/static.wav"
+      }
+    },
+    "stone-well": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-05.webp"
+      }
+    },
+    "strings": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/strings.wav"
+      }
+    },
+    "track": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-09.webp"
+      }
+    },
+    "yard": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-12.webp"
+      }
+    },
+    "phone-fog": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-02.webp"
+      }
+    },
+    "search-paper": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-03.webp"
+      }
+    },
+    "campus-banner": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-04.webp"
+      }
+    },
+    "bbs-paper": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-05.webp"
+      }
+    },
+    "shop-cheer": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-06A.webp"
+      }
+    },
+    "shop-corrupt": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-06B.webp"
+      }
+    },
+    "forum-paper": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-13.webp"
+      }
+    },
+    "archive-paper": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-14.webp"
+      }
+    },
+    "intrusion-screen": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-15.webp"
+      }
+    },
+    "well-depth": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/BG-17.webp"
+      }
+    },
+    "search-logo": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-03.webp"
+      }
+    },
+    "campus-plan": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-04.webp"
+      }
+    },
+    "vitals-scan": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-08.webp"
+      }
+    },
+    "pact-scan": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-10.webp"
+      }
+    },
+    "diary-scan": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-11.webp"
+      }
+    },
+    "record-scan": {
+      "type": "image",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/files/luogao-v2/IMG-12.webp"
+      }
+    },
+    "north-street-theme": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/north-street-theme.ogg"
+      }
+    },
+    "wechat-2341": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/wechat-2341.ogg"
+      }
+    },
+    "well-backup": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/well-backup.ogg"
+      }
+    },
+    "hospital-0600": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/hospital-0600.ogg"
+      }
+    }
+  },
+  "variables": {
+    "observer": "用于阴榜与喜报演出的玩家化名",
+    "clues": "已发现的八份调查线索",
+    "forumOpen": "七闻论坛通行口令已验证",
+    "clinicOpen": "医务室病历库口令已验证",
+    "recordOpen": "已调出陈文斌原始学籍卡",
+    "revoked": "已集齐线索并注销井契",
+    "fakeMessage": "校医绝笔归档后，陈宇的异常微信已经送达",
+    "phoneTab": "调查期间保留手机当前打开的微信或朋友圈标签"
+  },
+  "nodes": [
+    {
+      "id": "start",
+      "title": "序章 · 北街离线调查终端",
+      "source": {
+        "html": "nodes/start/index.html",
+        "css": "nodes/start/style.css",
+        "javascript": "nodes/start/node.js"
+      },
+      "assets": [
+        "desktop",
+        "north-street-theme"
+      ],
+      "signals": [
+        {
+          "id": "open-case",
+          "label": "打开调查终端"
+        }
+      ]
+    },
+    {
+      "id": "qiandu",
+      "title": "01–02 · 陈宇的微信与千度搜索",
+      "source": {
+        "html": "nodes/qiandu/index.html",
+        "css": "nodes/qiandu/style.css",
+        "javascript": "nodes/qiandu/node.js"
+      },
+      "assets": [
+        "desktop",
+        "hallway",
+        "hallway-revealed",
+        "night-school",
+        "north-street-theme",
+        "phone-fog",
+        "search-logo",
+        "search-paper",
+        "selfie",
+        "selfie-dark",
+        "static",
+        "wechat-2341"
+      ],
+      "signals": [
+        {
+          "id": "school",
+          "label": "进入校园网"
+        },
+        {
+          "id": "bbs",
+          "label": "打开天涯沉帖"
+        },
+        {
+          "id": "shop",
+          "label": "进入北街汤店官网"
+        },
+        {
+          "id": "forum",
+          "label": "进入七闻论坛"
+        }
+      ]
+    },
+    {
+      "id": "campus",
+      "title": "03 · 罗山高中校园网（2006）",
+      "source": {
+        "html": "nodes/campus/index.html",
+        "css": "nodes/campus/style.css",
+        "javascript": "nodes/campus/node.js"
+      },
+      "assets": [
+        "campus-banner",
+        "desktop",
+        "hallway",
+        "hallway-revealed",
+        "night-school",
+        "north-street-theme",
+        "phone-fog",
+        "selfie",
+        "selfie-dark",
+        "static",
+        "wechat-2341"
+      ],
+      "signals": [
+        {
+          "id": "map",
+          "label": "打开老校区六点位地图"
+        },
+        {
+          "id": "forum",
+          "label": "按源码指引进入七闻论坛"
+        },
+        {
+          "id": "archive",
+          "label": "进入校史档案总库"
+        },
+        {
+          "id": "search",
+          "label": "回到千度首页",
+          "role": "navigation"
+        }
+      ]
+    },
+    {
+      "id": "campus-map",
+      "title": "03B · 北街老校区六点位",
+      "source": {
+        "html": "nodes/campus-map/index.html",
+        "css": "nodes/campus-map/style.css",
+        "javascript": "nodes/campus-map/node.js"
+      },
+      "assets": [
+        "building",
+        "campus-plan",
+        "clinic",
+        "desktop",
+        "gate",
+        "hallway",
+        "hallway-revealed",
+        "library",
+        "night-school",
+        "north-street-theme",
+        "phone-fog",
+        "selfie",
+        "selfie-dark",
+        "static",
+        "stone-well",
+        "track",
+        "yard",
+        "wechat-2341"
+      ],
+      "signals": [
+        {
+          "id": "school",
+          "label": "返回校园网",
+          "role": "navigation"
+        },
+        {
+          "id": "forum",
+          "label": "按源码指引进入七闻论坛"
+        },
+        {
+          "id": "clinic",
+          "label": "打开医务室加密入口"
+        },
+        {
+          "id": "search",
+          "label": "回到千度首页",
+          "role": "navigation"
+        }
+      ]
+    },
+    {
+      "id": "bbs",
+      "title": "04 · 天涯怀旧版 BBS",
+      "source": {
+        "html": "nodes/bbs/index.html",
+        "css": "nodes/bbs/style.css",
+        "javascript": "nodes/bbs/node.js"
+      },
+      "assets": [
+        "bbs-paper",
+        "class-redacted",
+        "desktop",
+        "hallway",
+        "hallway-revealed",
+        "night-school",
+        "north-street-theme",
+        "phone-fog",
+        "selfie",
+        "selfie-dark",
+        "static",
+        "wechat-2341"
+      ],
+      "signals": [
+        {
+          "id": "shop",
+          "label": "追查老刘头大肠汤"
+        },
+        {
+          "id": "forum",
+          "label": "追查校医在七闻论坛的帖子"
+        },
+        {
+          "id": "search",
+          "label": "回到千度首页",
+          "role": "navigation"
+        }
+      ]
+    },
+    {
+      "id": "soup-shop",
+      "title": "05 · 北街老刘头大肠汤",
+      "source": {
+        "html": "nodes/soup-shop/index.html",
+        "css": "nodes/soup-shop/style.css",
+        "javascript": "nodes/soup-shop/node.js"
+      },
+      "assets": [
+        "desktop",
+        "hallway",
+        "hallway-revealed",
+        "night-school",
+        "north-street-theme",
+        "phone-fog",
+        "selfie",
+        "selfie-dark",
+        "shop-cheer",
+        "shop-corrupt",
+        "soup",
+        "soup-dark",
+        "static",
+        "strings",
+        "wechat-2341"
+      ],
+      "signals": [
+        {
+          "id": "forum",
+          "label": "带着隐藏笔记进入七闻论坛"
+        },
+        {
+          "id": "search",
+          "label": "回到千度首页",
+          "role": "navigation"
+        }
+      ]
+    },
+    {
+      "id": "qiwen",
+      "title": "06 · 七闻论坛加密版",
+      "source": {
+        "html": "nodes/qiwen/index.html",
+        "css": "nodes/qiwen/style.css",
+        "javascript": "nodes/qiwen/node.js"
+      },
+      "assets": [
+        "bell",
+        "desktop",
+        "forum-paper",
+        "hallway",
+        "hallway-revealed",
+        "night-school",
+        "north-street-theme",
+        "notice",
+        "phone-fog",
+        "selfie",
+        "selfie-dark",
+        "static",
+        "vitals-scan",
+        "wechat-2341"
+      ],
+      "signals": [
+        {
+          "id": "message",
+          "label": "查收凌晨 00:14 的微信",
+          "when": "归档置顶帖后查收异常消息。"
+        },
+        {
+          "id": "clinic",
+          "label": "进入医务室旧档库",
+          "when": "已归档校医的置顶帖。"
+        },
+        {
+          "id": "decision",
+          "label": "打开归档终端",
+          "when": "已归档校医的置顶帖。"
+        },
+        {
+          "id": "search",
+          "label": "回到千度首页",
+          "role": "navigation"
+        }
+      ]
+    },
+    {
+      "id": "midnight-wechat",
+      "title": "07 · 凌晨 00:14 异常微信",
+      "source": {
+        "html": "nodes/midnight-wechat/index.html",
+        "css": "nodes/midnight-wechat/style.css",
+        "javascript": "nodes/midnight-wechat/node.js"
+      },
+      "assets": [
+        "bell",
+        "desktop",
+        "forum-paper",
+        "hallway",
+        "hallway-revealed",
+        "night-school",
+        "north-street-theme",
+        "phone-fog",
+        "selfie",
+        "selfie-dark",
+        "static",
+        "wechat-2341"
+      ],
+      "signals": [
+        {
+          "id": "forum",
+          "label": "前往七闻论坛",
+          "role": "navigation"
+        },
+        {
+          "id": "clinic",
+          "label": "追查医务室旧档"
+        },
+        {
+          "id": "decision",
+          "label": "打开归档终端",
+          "when": "已收到异常微信。"
+        },
+        {
+          "id": "search",
+          "label": "回到千度首页",
+          "role": "navigation"
+        }
+      ]
+    },
+    {
+      "id": "infirmary",
+      "title": "08 · 北街医务室与后勤旧档库",
+      "source": {
+        "html": "nodes/infirmary/index.html",
+        "css": "nodes/infirmary/style.css",
+        "javascript": "nodes/infirmary/node.js"
+      },
+      "assets": [
+        "archive-paper",
+        "bell",
+        "desktop",
+        "diary-scan",
+        "hallway",
+        "hallway-revealed",
+        "night-school",
+        "north-street-theme",
+        "pact-scan",
+        "phone-fog",
+        "selfie",
+        "selfie-dark",
+        "static",
+        "wechat-2341",
+        "well-backup"
+      ],
+      "signals": [
+        {
+          "id": "archive",
+          "label": "调阅原始学籍",
+          "when": "医务室口令验证成功。"
+        },
+        {
+          "id": "decision",
+          "label": "打开归档终端",
+          "when": "医务室口令验证成功。"
+        },
+        {
+          "id": "search",
+          "label": "回到千度首页",
+          "role": "navigation"
+        }
+      ]
+    },
+    {
+      "id": "student-archive",
+      "title": "09 · 校史档案总库",
+      "source": {
+        "html": "nodes/student-archive/index.html",
+        "css": "nodes/student-archive/style.css",
+        "javascript": "nodes/student-archive/node.js"
+      },
+      "assets": [
+        "archive-paper",
+        "desktop",
+        "hallway",
+        "hallway-revealed",
+        "night-school",
+        "north-street-theme",
+        "phone-fog",
+        "selfie",
+        "selfie-dark",
+        "static",
+        "wechat-2341"
+      ],
+      "signals": [
+        {
+          "id": "clinic",
+          "label": "返回医务室查原始学号",
+          "role": "navigation"
+        },
+        {
+          "id": "intrusion",
+          "label": "调出学籍与替身名录",
+          "when": "医务室已授权且原始学号正确。"
+        },
+        {
+          "id": "search",
+          "label": "回到千度首页",
+          "role": "navigation"
+        }
+      ]
+    },
+    {
+      "id": "archive-intrusion",
+      "title": "09B · 阴榜篡改与血契注销",
+      "source": {
+        "html": "nodes/archive-intrusion/index.html",
+        "css": "nodes/archive-intrusion/style.css",
+        "javascript": "nodes/archive-intrusion/node.js"
+      },
+      "assets": [
+        "bell",
+        "desktop",
+        "hallway",
+        "hallway-revealed",
+        "intrusion-screen",
+        "night-school",
+        "north-street-theme",
+        "notice",
+        "phone-fog",
+        "record-scan",
+        "selfie",
+        "selfie-dark",
+        "static",
+        "wechat-2341"
+      ],
+      "signals": [
+        {
+          "id": "archive",
+          "label": "返回学籍检索",
+          "role": "navigation"
+        },
+        {
+          "id": "decision",
+          "label": "进入终局抉择",
+          "when": "原始学籍卡已调出。"
+        },
+        {
+          "id": "search",
+          "label": "回到千度首页",
+          "role": "navigation"
+        }
+      ]
+    },
+    {
+      "id": "terminal",
+      "title": "终局 · 30 秒归档抉择",
+      "source": {
+        "html": "nodes/terminal/index.html",
+        "css": "nodes/terminal/style.css",
+        "javascript": "nodes/terminal/node.js"
+      },
+      "assets": [
+        "bell",
+        "cctv",
+        "selfie-dark",
+        "siren",
+        "notice",
+        "static",
+        "north-street-theme"
+      ],
+      "signals": [
+        {
+          "id": "honor",
+          "label": "默认归档或确认补录",
+          "when": "医务室未解密时确认归档，或 30 秒内未作出有效选择（无论解密与否）。"
+        },
+        {
+          "id": "soup",
+          "label": "赴约接陈宇",
+          "when": "医务室已解锁、未注销血契，并选择前往北街老校门。"
+        },
+        {
+          "id": "well",
+          "label": "独自打开井盖",
+          "when": "已解密医务室并调出原始学籍卡，选择独自下井。"
+        },
+        {
+          "id": "rescue",
+          "label": "公开档案并模拟报警",
+          "when": "八份线索齐全，已调出学籍并注销血契，在限时内选择救援。"
+        }
+      ]
+    },
+    {
+      "id": "ending-honor",
+      "title": "结局一 · 光荣榜上的新面孔",
+      "source": {
+        "html": "nodes/ending-honor/index.html",
+        "css": "nodes/ending-honor/style.css",
+        "javascript": "nodes/ending-honor/node.js"
+      },
+      "assets": [
+        "reflection",
+        "static",
+        "north-street-theme"
+      ],
+      "signals": []
+    },
+    {
+      "id": "ending-soup",
+      "title": "结局二 · 热气腾腾的大肠汤",
+      "source": {
+        "html": "nodes/ending-soup/index.html",
+        "css": "nodes/ending-soup/style.css",
+        "javascript": "nodes/ending-soup/node.js"
+      },
+      "assets": [
+        "breakfast",
+        "bell",
+        "north-street-theme"
+      ],
+      "signals": []
+    },
+    {
+      "id": "ending-well",
+      "title": "结局三 · 地下早自习",
+      "source": {
+        "html": "nodes/ending-well/index.html",
+        "css": "nodes/ending-well/style.css",
+        "javascript": "nodes/ending-well/node.js"
+      },
+      "assets": [
+        "classroom",
+        "bell",
+        "north-street-theme",
+        "well-depth"
+      ],
+      "signals": []
+    },
+    {
+      "id": "ending-rescue",
+      "title": "结局四 · 云覆灵山，大雾未散",
+      "source": {
+        "html": "nodes/ending-rescue/index.html",
+        "css": "nodes/ending-rescue/style.css",
+        "javascript": "nodes/ending-rescue/node.js"
+      },
+      "assets": [
+        "rescue",
+        "class-altered",
+        "mountain",
+        "notice",
+        "static",
+        "north-street-theme",
+        "hospital-0600"
+      ],
+      "signals": []
+    }
+  ],
+  "edges": [
+    {
+      "id": "terminal-honor",
+      "source": {
+        "nodeId": "terminal",
+        "signal": "honor"
+      },
+      "targetNodeId": "ending-honor",
+      "mode": "replace"
+    },
+    {
+      "id": "terminal-soup",
+      "source": {
+        "nodeId": "terminal",
+        "signal": "soup"
+      },
+      "targetNodeId": "ending-soup",
+      "mode": "replace"
+    },
+    {
+      "id": "terminal-well",
+      "source": {
+        "nodeId": "terminal",
+        "signal": "well"
+      },
+      "targetNodeId": "ending-well",
+      "mode": "replace"
+    },
+    {
+      "id": "terminal-rescue",
+      "source": {
+        "nodeId": "terminal",
+        "signal": "rescue"
+      },
+      "targetNodeId": "ending-rescue",
+      "mode": "replace"
+    },
+    {
+      "id": "campus-map",
+      "source": {
+        "nodeId": "campus",
+        "signal": "map"
+      },
+      "targetNodeId": "campus-map",
+      "mode": "push"
+    },
+    {
+      "id": "campus-forum",
+      "source": {
+        "nodeId": "campus",
+        "signal": "forum"
+      },
+      "targetNodeId": "qiwen",
+      "mode": "push"
+    },
+    {
+      "id": "campus-archive",
+      "source": {
+        "nodeId": "campus",
+        "signal": "archive"
+      },
+      "targetNodeId": "student-archive",
+      "mode": "push"
+    },
+    {
+      "id": "campus-map-school",
+      "source": {
+        "nodeId": "campus-map",
+        "signal": "school"
+      },
+      "targetNodeId": "campus",
+      "mode": "push"
+    },
+    {
+      "id": "campus-map-forum",
+      "source": {
+        "nodeId": "campus-map",
+        "signal": "forum"
+      },
+      "targetNodeId": "qiwen",
+      "mode": "push"
+    },
+    {
+      "id": "campus-map-clinic",
+      "source": {
+        "nodeId": "campus-map",
+        "signal": "clinic"
+      },
+      "targetNodeId": "infirmary",
+      "mode": "push"
+    },
+    {
+      "id": "bbs-shop",
+      "source": {
+        "nodeId": "bbs",
+        "signal": "shop"
+      },
+      "targetNodeId": "soup-shop",
+      "mode": "push"
+    },
+    {
+      "id": "bbs-forum",
+      "source": {
+        "nodeId": "bbs",
+        "signal": "forum"
+      },
+      "targetNodeId": "qiwen",
+      "mode": "push"
+    },
+    {
+      "id": "soup-shop-forum",
+      "source": {
+        "nodeId": "soup-shop",
+        "signal": "forum"
+      },
+      "targetNodeId": "qiwen",
+      "mode": "push"
+    },
+    {
+      "id": "qiwen-message",
+      "source": {
+        "nodeId": "qiwen",
+        "signal": "message"
+      },
+      "targetNodeId": "midnight-wechat",
+      "mode": "push"
+    },
+    {
+      "id": "qiwen-clinic",
+      "source": {
+        "nodeId": "qiwen",
+        "signal": "clinic"
+      },
+      "targetNodeId": "infirmary",
+      "mode": "push"
+    },
+    {
+      "id": "qiwen-decision",
+      "source": {
+        "nodeId": "qiwen",
+        "signal": "decision"
+      },
+      "targetNodeId": "terminal",
+      "mode": "replace"
+    },
+    {
+      "id": "midnight-wechat-forum",
+      "source": {
+        "nodeId": "midnight-wechat",
+        "signal": "forum"
+      },
+      "targetNodeId": "qiwen",
+      "mode": "push"
+    },
+    {
+      "id": "midnight-wechat-clinic",
+      "source": {
+        "nodeId": "midnight-wechat",
+        "signal": "clinic"
+      },
+      "targetNodeId": "infirmary",
+      "mode": "push"
+    },
+    {
+      "id": "midnight-wechat-decision",
+      "source": {
+        "nodeId": "midnight-wechat",
+        "signal": "decision"
+      },
+      "targetNodeId": "terminal",
+      "mode": "replace"
+    },
+    {
+      "id": "infirmary-archive",
+      "source": {
+        "nodeId": "infirmary",
+        "signal": "archive"
+      },
+      "targetNodeId": "student-archive",
+      "mode": "push"
+    },
+    {
+      "id": "infirmary-decision",
+      "source": {
+        "nodeId": "infirmary",
+        "signal": "decision"
+      },
+      "targetNodeId": "terminal",
+      "mode": "replace"
+    },
+    {
+      "id": "student-archive-clinic",
+      "source": {
+        "nodeId": "student-archive",
+        "signal": "clinic"
+      },
+      "targetNodeId": "infirmary",
+      "mode": "push"
+    },
+    {
+      "id": "student-archive-intrusion",
+      "source": {
+        "nodeId": "student-archive",
+        "signal": "intrusion"
+      },
+      "targetNodeId": "archive-intrusion",
+      "mode": "push"
+    },
+    {
+      "id": "archive-intrusion-archive",
+      "source": {
+        "nodeId": "archive-intrusion",
+        "signal": "archive"
+      },
+      "targetNodeId": "student-archive",
+      "mode": "push"
+    },
+    {
+      "id": "archive-intrusion-decision",
+      "source": {
+        "nodeId": "archive-intrusion",
+        "signal": "decision"
+      },
+      "targetNodeId": "terminal",
+      "mode": "replace"
+    },
+    {
+      "id": "qiandu-school",
+      "source": {
+        "nodeId": "qiandu",
+        "signal": "school"
+      },
+      "targetNodeId": "campus",
+      "mode": "push"
+    },
+    {
+      "id": "qiandu-bbs",
+      "source": {
+        "nodeId": "qiandu",
+        "signal": "bbs"
+      },
+      "targetNodeId": "bbs",
+      "mode": "push"
+    },
+    {
+      "id": "qiandu-shop",
+      "source": {
+        "nodeId": "qiandu",
+        "signal": "shop"
+      },
+      "targetNodeId": "soup-shop",
+      "mode": "push"
+    },
+    {
+      "id": "qiandu-forum",
+      "source": {
+        "nodeId": "qiandu",
+        "signal": "forum"
+      },
+      "targetNodeId": "qiwen",
+      "mode": "push"
+    },
+    {
+      "id": "campus-search",
+      "source": {
+        "nodeId": "campus",
+        "signal": "search"
+      },
+      "targetNodeId": "qiandu",
+      "mode": "push"
+    },
+    {
+      "id": "campus-map-search",
+      "source": {
+        "nodeId": "campus-map",
+        "signal": "search"
+      },
+      "targetNodeId": "qiandu",
+      "mode": "push"
+    },
+    {
+      "id": "bbs-search",
+      "source": {
+        "nodeId": "bbs",
+        "signal": "search"
+      },
+      "targetNodeId": "qiandu",
+      "mode": "push"
+    },
+    {
+      "id": "soup-shop-search",
+      "source": {
+        "nodeId": "soup-shop",
+        "signal": "search"
+      },
+      "targetNodeId": "qiandu",
+      "mode": "push"
+    },
+    {
+      "id": "qiwen-search",
+      "source": {
+        "nodeId": "qiwen",
+        "signal": "search"
+      },
+      "targetNodeId": "qiandu",
+      "mode": "push"
+    },
+    {
+      "id": "midnight-wechat-search",
+      "source": {
+        "nodeId": "midnight-wechat",
+        "signal": "search"
+      },
+      "targetNodeId": "qiandu",
+      "mode": "push"
+    },
+    {
+      "id": "infirmary-search",
+      "source": {
+        "nodeId": "infirmary",
+        "signal": "search"
+      },
+      "targetNodeId": "qiandu",
+      "mode": "push"
+    },
+    {
+      "id": "student-archive-search",
+      "source": {
+        "nodeId": "student-archive",
+        "signal": "search"
+      },
+      "targetNodeId": "qiandu",
+      "mode": "push"
+    },
+    {
+      "id": "archive-intrusion-search",
+      "source": {
+        "nodeId": "archive-intrusion",
+        "signal": "search"
+      },
+      "targetNodeId": "qiandu",
+      "mode": "push"
+    },
+    {
+      "id": "start-open-case",
+      "source": {
+        "nodeId": "start",
+        "signal": "open-case"
+      },
+      "targetNodeId": "qiandu",
+      "mode": "replace"
+    }
+  ]
+}
