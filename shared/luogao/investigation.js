@@ -47,9 +47,30 @@ export function mountInvestigation(context) {
   let endOfForum;
   let closeRecording;
   const comparison = ['', ''];
+  function missionText() {
+    const sites = (context.state.get('visitedSites') ?? []).length;
+    const hasSrc = context.state.get('clues').includes('source');
+    const bbsOk = Boolean(context.state.get('bbsPhotoChecked'));
+    const ledgerOk = context.state.get('clues').includes('ledger');
+    const map = {
+      search: '📌 当前目标：在千度输入关键词（或点击下方词条）展开调查，并在右侧手机发送试探回复',
+      school: `📌 解锁档案库条件：勘察「老校区交互平面图」≥2处点位 (${sites}/2) ＋ 点击「查看源码」(${hasSrc?'✓':'未完成'})`,
+      map: `📌 交互任务：点击地图编号勘察点位（已勘察 ${sites}/6 处，需 ≥2 处解锁校史档案总库）`,
+      bbs: `📌 解锁下站条件：${bbsOk ? '✓ 已核对 1972 毕业照附件，可前往老刘头大肠汤或七闻论坛' : '🔒 请先点击帖内「附件：1972 届黑白毕业照」查看细节'}`,
+      shop: `📌 解锁下站条件：${ledgerOk ? '✓ 已获取隐藏笔记，可前往七闻论坛' : '🔒 请点击「查看：老店三代传人隐藏笔记」解锁七闻论坛'}`,
+      forum: context.state.get('forumOpen') ? '📌 当前目标：阅读七闻论坛置顶帖至文末，或点击「读完并归档此帖」触发 00:14 新消息' : '📌 解锁条件：输入 8 位大写字母口令（提示：老教学楼口令规则）',
+      message: '📌 当前目标：查看右侧手机 00:14 新消息，或进入医务室后台 / 归档终端',
+      clinic: context.state.get('clinicOpen') ? '📌 当前目标：展开查阅 1968/1972/2026 旧档，获取学号后进入校史档案总库' : '📌 解锁条件：输入「罗高建校四位年份 + 1959掩埋月日」（8位数字）',
+      archive: '📌 解锁条件：输入第一任「替身」的 6 位原始学号，调取阴榜名录',
+      intrusion: hasAll(context) ? '📌 已集齐 8 份线索：可点击「注销血契」并进入终局抉择！' : `📌 终局条件：集齐 8 份核心线索（当前 ${clues(context).length}/8）后方可注销血契`
+    };
+    return map[state.page] || '';
+  }
   function sync() {
     const count = clues(context).length;
     $('[data-journal]').textContent = `线索簿 ${count} / ${Object.keys(clueInfo).length}`;
+    const m = $('[data-mission]');
+    if (m) m.textContent = missionText();
   }
   function savePosition() {
     const {query,trail} = state;
@@ -72,7 +93,8 @@ export function mountInvestigation(context) {
     const y = keep ? web.scrollTop : 0;
     $('[data-address]').textContent = pages[state.page]+(state.page==='search' && state.query ? '?wd='+encodeURIComponent(state.query) : '');
     $('[data-act=source]').hidden = !['school','map'].includes(state.page);
-    $('[data-act=back]').disabled = !state.trail.length && !context.navigation.canBack();
+    const canGoBack = Boolean(state.trail.length || context.navigation.canBack());
+    for (const btn of root.querySelectorAll('[data-act=back]')) btn.disabled = !canGoBack;
     web.innerHTML = renderPage(context,state);
     for (const link of web.querySelectorAll('[data-act^="page:"]')) {
       link.disabled = !context.navigation.connected(link.dataset.act.slice(5));
@@ -177,6 +199,11 @@ export function mountInvestigation(context) {
   function photo(id) {
     const entry=photoData[id];
     if (!entry) return;
+    if (id==='class-redacted' && !context.state.get('bbsPhotoChecked')) {
+      context.state.set('bbsPhotoChecked', true);
+      sound(context,'notice');
+      drawPage({keep:true});
+    }
     const [title,alternate,caption,reveal,initial=20]=entry;
     if (id==='hallway') {addClues(context,'motto');sync();}
     const originalButton = id==='hallway' ? b('查看原图','original','pixel-btn') : '';
@@ -249,11 +276,19 @@ export function mountInvestigation(context) {
     const act=target.dataset.act;
     const [kind,arg]=act.split(':');
     if (kind==='page') {void leave(arg);return;}
+    if (kind==='locked') {popup('尚未触发解锁条件',`<p>${e(arg)}</p><p>完成当前页面的交互探索后即可自动解锁下一阶段。</p>`);return;}
+    if (kind==='reply') {
+      const prev=context.state.get('phoneReplies') ?? [];
+      if (!prev.includes(arg)) {context.state.set('phoneReplies',[...prev,arg]);sound(context,'notice');drawPhone();}
+      return;
+    }
     if (kind==='query') {search(arg,{ghost:true});return;}
     if (kind==='photo') {photo(arg);return;}
     if (kind==='recording') {playRecording(arg);return;}
     if (kind==='site') {
       const i=Number(arg);const [title,desc]=text.points[i];
+      const visited=context.state.get('visitedSites') ?? [];
+      if (!visited.includes(i)) {context.state.set('visitedSites',[...visited,i]);drawPage({keep:true});}
       if (i===1) {addClues(context,'motto');sync();}
       popup(title,`${image(context,siteArt[i],title)}<p>${e(desc.split('（点击')[0])}</p>${i===1?b('检查三楼最东侧窗户','window','pixel-btn'):''}${i===4?b('进入医务室加密入口','page:clinic','pixel-btn'):''}${i===5?picWell():''}`); return;
     }

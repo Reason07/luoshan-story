@@ -27,24 +27,35 @@ function search(ctx,query) {
   const total = id >= 3 ? 1 : hits.length;
   return `<section class="web-page search-page ${query ? 'results' : 'lobby'}" ${art(ctx,'search-paper')}><div class="search-inner"><p class="web-kicker">网页 / 档案 / 地方志 &nbsp; ▣ &nbsp; 2006 离线镜像</p><div class="search-brand">${image(ctx,'search-logo','千度一下')}<small>2006</small></div>${query?'':'<p class="search-lead">从旧网页里找回消失的人。</p>'}<form class="searchbox" data-form="search"><input name="query" aria-label="搜索关键词" placeholder="输入关键词…" maxlength="80" value="${e(query)}" required><button class="pixel-btn" type="submit">千度搜索</button></form>${query ? `<p class="result-count">千度为您找到相关结果约 ${total} 条（用时 ${times[id] || '0.02'} 秒）</p><p class="ghost-result" data-ghost hidden>别搜了。他已经下来了。现在拿着他手机的人，不是陈宇。</p>`:''}${hits.map(n=>`<article class="result">${link(e(text.search[n][0]),results[n])}<p>${e(text.search[n][1])}</p><small>${pages[results[n]]}</small></article>`).join('')}${id>=3 ? `<article class="result">${e(text.lore[id-3])}</article>`:''}${query && !total?'<p>没有匹配的离线镜像。试试陈宇聊天和论坛里提到的全称，或者查年份。</p>':''}<div class="search-tips">${suggestions(query?keys:keys.slice(0,3))}</div>${query?'':'<p class="search-hint"><b>调查笔记 01</b>　陈宇在微信里留下了检索词。旧网页上的按钮、附件和源码都可能有线索。</p>'}</div></section>`;
 }
+const backBtn = () => b('← 返回上一页', 'back', 'pixel-btn');
+const gatedBtn = (label, dest, unlocked, lockTip) => unlocked
+  ? b(label, `page:${dest}`, 'pixel-btn')
+  : b(`🔒 ${label}（${lockTip}）`, `locked:${lockTip}`, 'pixel-btn gate-locked');
+
 function school(ctx) {
-  return `<section class="web-page campus-page"><header class="campus-banner" ${art(ctx,'campus-banner')}><small>LUOSHAN SENIOR HIGH SCHOOL / ARCHIVE 2006</small><h2>罗山县高级中学</h2></header><div class="announcement"><span>${e(text.announcement)}</span></div><nav class="section-nav">${pixel('老校区交互平面图','page:map')}${pixel('查看源码','source')}${pixel('校史档案总库','page:archive')}</nav><h3>学校历史沿革</h3><p>${e(text.history)}</p><h3>历届「特殊英才保送榜」节选</h3><div class="document">${ps(text.honor)}</div><p>您是第 <span class="counter">008942</span> 位访客</p></section>`;
+  const sites = ctx.state.get('visitedSites') ?? [];
+  const hasSrc = ctx.state.get('clues').includes('source');
+  const archiveUnlocked = hasSrc && sites.length >= 2;
+  const lockTip = `需先勘察平面图≥2处点位(${sites.length}/2)并查看源码(${hasSrc ? '✓' : '未查'})`;
+  return `<section class="web-page campus-page"><header class="campus-banner" ${art(ctx,'campus-banner')}><small>LUOSHAN SENIOR HIGH SCHOOL / ARCHIVE 2006</small><h2>罗山县高级中学</h2></header><div class="announcement"><span>${e(text.announcement)}</span></div><nav class="section-nav">${pixel('老校区交互平面图','page:map')}${pixel('查看源码','source')}${gatedBtn('校史档案总库','archive',archiveUnlocked,lockTip)}${backBtn()}</nav><h3>学校历史沿革</h3><p>${e(text.history)}</p><h3>历届「特殊英才保送榜」节选</h3><div class="document">${ps(text.honor)}</div><p>您是第 <span class="counter">008942</span> 位访客</p></section>`;
 }
 const coords = [[50,88],[51,56],[15,43],[87,63],[19,71],[69,19]];
 export const siteNames = ['老校门','老教学楼','大操场','老图书室','医务室','封存古井'];
 export const siteArt = ['gate','building','track','library','clinic','yard'];
 function map(ctx) {
-  return `<section class="web-page campus-page">${intro('北街老校区 · 66 亩','校园网 / 导览图')}<p>旧版导览图已修复。点击编号查看建筑档案。</p><div class="map">${image(ctx,'campus-plan','北街老校区手绘导览图')}${siteNames.map((label,i)=>b(`0${i+1}`,`site:${i}`,'site',`aria-label="${label}" title="${label}" style="--x:${coords[i][0]}%;--y:${coords[i][1]}%"`)).join('')}</div><nav class="section-nav" aria-label="六个校区点位">${siteNames.map((label,i)=>pixel(`0${i+1} ${label}`,`site:${i}`)).join('')}</nav><nav class="section-nav">${link('返回校园网','school')}</nav></section>`;
+  const visited = ctx.state.get('visitedSites') ?? [];
+  return `<section class="web-page campus-page">${intro('北街老校区 · 66 亩','校园网 / 导览图')}<p>旧版导览图已修复。点击编号勘察建筑档案（已勘察 <b>${visited.length} / 6</b> 处，勘察 ≥2 处可解锁档案总库）。</p><div class="map">${image(ctx,'campus-plan','北街老校区手绘导览图')}${siteNames.map((label,i)=>{const done=visited.includes(i);return b(`${done?'✓':'0'+(i+1)}`,`site:${i}`,`site ${done?'site-done':''}`,`aria-label="${label}" title="${label}" style="--x:${coords[i][0]}%;--y:${coords[i][1]}%"`);}).join('')}</div><nav class="section-nav" aria-label="六个校区点位">${siteNames.map((label,i)=>pixel(`${visited.includes(i)?'✓ ':''}0${i+1} ${label}`,`site:${i}`)).join('')}</nav><nav class="section-nav">${link('返回校园网','school')} ${backBtn()}</nav></section>`;
 }
 function bbs(ctx) {
+  const checked = Boolean(ctx.state.get('bbsPhotoChecked'));
   return `<section class="web-page bbs-page" ${art(ctx,'bbs-paper')}><header class="forum-head"><b>天涯 · 怀旧版 BBS</b>　${e(text.bbs.meta)}</header><h2>${e(text.bbs.title)}</h2>${text.bbs.posts.map((post,i) => {
     const at = post.indexOf('：');
-    return `<article class="post">${at<0?`<p>${e(post)}</p>`:`<header>${e(post.slice(0,at))}</header><p>${e(post.slice(at+1))}</p>`}${i===0?pic(ctx,'class-redacted','附件：1972 届黑白毕业照'):''}</article>`;
-  }).join('')}<nav class="section-nav">${link('去老刘头大肠汤官网','shop')} ${link('去七闻论坛','forum')}</nav></section>`;
+    return `<article class="post">${at<0?`<p>${e(post)}</p>`:`<header>${e(post.slice(0,at))}</header><p>${e(post.slice(at+1))}</p>`}${i===0?pic(ctx,'class-redacted','附件：1972 届黑白毕业照（点击核对解锁下站）'):''}</article>`;
+  }).join('')}<nav class="section-nav">${gatedBtn('去老刘头大肠汤官网','shop',checked,'需先点击上方1972毕业照附件')} ${gatedBtn('去七闻论坛','forum',checked,'需先点击上方1972毕业照附件')} ${backBtn()}</nav></section>`;
 }
 function shop(ctx) {
   const dark = ctx.state.get('clues').includes('ledger');
-  return dark ? `<section class="web-page shop-dark" ${art(ctx,'shop-corrupt')}>${intro(text.shop.note[0],'CACHE 1968 / 非公开记录')}${pic(ctx,'soup-dark','异常快照：原网页图片遭替换')}${ps(text.shop.note.slice(1))}<nav class="section-nav">${link('七闻论坛 →','forum')}</nav></section>` : `<section class="web-page shop-page" ${art(ctx,'shop-cheer')}><div class="shop-cheer">${intro('北街老刘头大肠汤','★ 正宗罗山风味 ★ 2004')}<div class="shop-steam">${pic(ctx,'soup','大铁锅 · 每日凌晨五点')}<span aria-hidden="true"></span></div>${ps(text.shop.intro)}${pixel('查看：老店三代传人隐藏笔记','ledger')}</div></section>`;
+  return dark ? `<section class="web-page shop-dark" ${art(ctx,'shop-corrupt')}>${intro(text.shop.note[0],'CACHE 1968 / 非公开记录')}${pic(ctx,'soup-dark','异常快照：原网页图片遭替换')}${ps(text.shop.note.slice(1))}<nav class="section-nav">${link('七闻论坛 →','forum')} ${backBtn()}</nav></section>` : `<section class="web-page shop-page" ${art(ctx,'shop-cheer')}><div class="shop-cheer">${intro('北街老刘头大肠汤','★ 正宗罗山风味 ★ 2004')}<div class="shop-steam">${pic(ctx,'soup','大铁锅 · 每日凌晨五点')}<span aria-hidden="true"></span></div>${ps(text.shop.intro)}${pixel('查看：老店三代传人隐藏笔记（解锁七闻论坛）','ledger')} ${backBtn()}</div></section>`;
 }
 const auth = (form,title,help,limit,numeric=false) => `<div class="auth-box"><h2>${title}</h2><p>${help}</p><form data-form="${form}"><label for="secret">${form==='archive'?'档案学号':'访问口令'}</label><div class="login-form"><input id="secret" name="secret" ${numeric?'inputmode="numeric"':'autocapitalize="characters"'} autocomplete="off" maxlength="${limit}" required><button class="pixel-btn" type="submit">${form==='archive'?'调档':'验证'}</button></div><p class="form-error" role="status" data-error></p></form>${pixel('对照已发现的线索','journal')}</div>`;
 function forum(ctx,state) {
@@ -71,10 +82,21 @@ export function renderPage(ctx,state) {
 }
 const stamp = label => `<time class="phone-time">${e(label)}</time>`;
 const bubble = body => `<p class="bubble">${e(body.replace(/^陈宇：/,''))}</p>`;
+const quickReplies = [
+  ['r1', '你在哪？发个定位给我！', '陈宇：别找了，老校门雾太重…我在「罗山五七中学」教学楼东侧等你。'],
+  ['r2', '别进老教学楼，等我！', '陈宇：太晚了…门自己关上了。去查「老刘头大肠汤」和「七闻论坛」。'],
+  ['r3', '我已查到 1972 年档案', '［系统回声］：1959 年的账本和 1972 年体检表，缺一不可。']
+];
 export function renderPhone(ctx,tab) {
   if (tab==='moments') return `<section class="moment">${stamp('2026-06-02 18:15')}<b>陈宇 · 朋友圈</b><p>${e(text.moment)}</p>${pic(ctx,'hallway','旧教学楼走廊.jpg','phone-image')}${ps(text.comments)}</section>`;
-  if (ctx.state.get('fakeMessage')) return `<span class="phone-system">陈宇 撤回了一条消息（×3）</span>${stamp('2026-06-06 00:14')}${text.returns.slice(2,5).map(bubble).join('')}${stamp('00:15')}${pic(ctx,'selfie-dark','夜间老校门自拍.jpg','phone-image')}${stamp('00:16')}${text.returns.slice(-2).map(bubble).join('')}${b('查看失联前的聊天缓存','old-chat','web-link phone-caption')}`;
-  return oldChat(ctx);
+  const replies = ctx.state.get('phoneReplies') ?? [];
+  const replyHtml = replies.map(id => {
+    const item = quickReplies.find(r=>r[0]===id);
+    return item ? `<p class="bubble bubble-me">我：${e(item[1])}</p><p class="bubble">${e(item[2].replace(/^陈宇：/,''))}</p>` : '';
+  }).join('');
+  const replyBtns = `<div class="phone-replies"><small>向终端发送试探回复：</small>${quickReplies.filter(r=>!replies.includes(r[0])).map(([id,q])=>b(q,`reply:${id}`,'reply-btn')).join('')}</div>`;
+  if (ctx.state.get('fakeMessage')) return `<span class="phone-system">陈宇 撤回了一条消息（×3）</span>${stamp('2026-06-06 00:14')}${text.returns.slice(2,5).map(bubble).join('')}${stamp('00:15')}${pic(ctx,'selfie-dark','夜间老校门自拍.jpg','phone-image')}${stamp('00:16')}${text.returns.slice(-2).map(bubble).join('')}${replyHtml}${replyBtns}${b('查看失联前的聊天缓存','old-chat','web-link phone-caption')}`;
+  return oldChat(ctx) + replyHtml + replyBtns;
 }
 export function oldChat(ctx) {
   return text.chat.map((line,i)=>{

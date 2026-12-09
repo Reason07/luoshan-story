@@ -9,6 +9,9 @@
   "initialState": {
     "observer": "访客008942",
     "clues": [],
+    "visitedSites": [],
+    "bbsPhotoChecked": false,
+    "phoneReplies": [],
     "forumOpen": false,
     "clinicOpen": false,
     "recordOpen": false,
