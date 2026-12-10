@@ -67,6 +67,10 @@ img {max-width:100%;display:block;}
 .browser-status {display:flex;justify-content:space-between;gap:10px;background:#263832;padding:5px 10px;}
 .mission-bar {background:#1e302b;color:#f3d299;border-bottom:1px solid #495d53;padding:6px 12px;font:12px/1.45 var(--font-body);letter-spacing:.03em;}
 .gate-locked {background:#dcd8c6!important;color:#686d60!important;border-style:dashed!important;}
+.gate-unlocked {background:#1f5c3e!important;color:#fff!important;border-color:#8dc49e!important;}
+.gate-unlocked:hover {background:#297650!important;}
+.modal-next {margin-top:12px;padding:10px 12px;background:#f2efe2;border:1px solid #8aa086;border-left:4px solid #236143;}
+.next-badge {margin:0 0 8px!important;font-weight:700;color:#1b4d34;font-size:13px;}
 .site-done {background:#236143!important;color:#fff!important;border-color:#a9c78e!important;}
 .phone-replies {margin-top:10px;padding-top:8px;border-top:1px dashed #4a6258;display:grid;gap:5px;}
 .phone-replies small {color:#c1cec0;font-size:11px;}

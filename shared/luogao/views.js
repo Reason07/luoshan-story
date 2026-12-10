@@ -29,7 +29,7 @@ function search(ctx,query) {
 }
 const backBtn = () => b('← 返回上一页', 'back', 'pixel-btn');
 const gatedBtn = (label, dest, unlocked, lockTip) => unlocked
-  ? b(label, `page:${dest}`, 'pixel-btn')
+  ? b(`✓ ${label} →`, `page:${dest}`, 'pixel-btn gate-unlocked')
   : b(`🔒 ${label}（${lockTip}）`, `locked:${lockTip}`, 'pixel-btn gate-locked');
 
 function school(ctx) {
@@ -48,10 +48,14 @@ function map(ctx) {
 }
 function bbs(ctx) {
   const checked = Boolean(ctx.state.get('bbsPhotoChecked'));
+  const inspected = (ctx.state.get('inspectedPhotos') ?? []).includes('class-redacted');
+  const photoLabel = inspected
+    ? '✓ 已核对细节：1972 届黑白毕业照（可再次查看）'
+    : '附件：1972 届黑白毕业照（点击放大并核对「＋」标记解锁下站）';
   return `<section class="web-page bbs-page" ${art(ctx,'bbs-paper')}><header class="forum-head"><b>天涯 · 怀旧版 BBS</b>　${e(text.bbs.meta)}</header><h2>${e(text.bbs.title)}</h2>${text.bbs.posts.map((post,i) => {
     const at = post.indexOf('：');
-    return `<article class="post">${at<0?`<p>${e(post)}</p>`:`<header>${e(post.slice(0,at))}</header><p>${e(post.slice(at+1))}</p>`}${i===0?pic(ctx,'class-redacted','附件：1972 届黑白毕业照（点击核对解锁下站）'):''}</article>`;
-  }).join('')}<nav class="section-nav">${gatedBtn('去老刘头大肠汤官网','shop',checked,'需先点击上方1972毕业照附件')} ${gatedBtn('去七闻论坛','forum',checked,'需先点击上方1972毕业照附件')} ${backBtn()}</nav></section>`;
+    return `<article class="post">${at<0?`<p>${e(post)}</p>`:`<header>${e(post.slice(0,at))}</header><p>${e(post.slice(at+1))}</p>`}${i===0?pic(ctx,'class-redacted',photoLabel):''}</article>`;
+  }).join('')}<nav class="section-nav">${gatedBtn('去老刘头大肠汤官网','shop',checked,'需先点击上方1972毕业照附件并查看细节')} ${gatedBtn('去七闻论坛','forum',checked,'需先点击上方1972毕业照附件并查看细节')} ${backBtn()}</nav></section>`;
 }
 function shop(ctx) {
   const dark = ctx.state.get('clues').includes('ledger');
@@ -59,23 +63,23 @@ function shop(ctx) {
 }
 const auth = (form,title,help,limit,numeric=false) => `<div class="auth-box"><h2>${title}</h2><p>${help}</p><form data-form="${form}"><label for="secret">${form==='archive'?'档案学号':'访问口令'}</label><div class="login-form"><input id="secret" name="secret" ${numeric?'inputmode="numeric"':'autocapitalize="characters"'} autocomplete="off" maxlength="${limit}" required><button class="pixel-btn" type="submit">${form==='archive'?'调档':'验证'}</button></div><p class="form-error" role="status" data-error></p></form>${pixel('对照已发现的线索','journal')}</div>`;
 function forum(ctx,state) {
-  if (!ctx.state.get('forumOpen')) return `<section class="web-page forum-page" ${art(ctx,'forum-paper')}>${intro('七闻论坛','PRIVATE BBS / 豫南地方文史')}${auth('forum','内部版块 · 登录认证','需输入 8 位大写字母。旧教学楼墙面还留着口令规则。',8)}</section>`;
-  return `<section class="web-page forum-page" ${art(ctx,'forum-paper')}>${intro(e(text.forum.title),'七闻论坛 / 老校医赵弘远 · 2026-06-05 22:10')}<span class="live-tag" aria-live="polite" data-online>当前在线人数：${state.online ? '2 · 另一位访客归属：罗山县北街66号老校区 · 实验楼后院井底' : '1'}</span> ${b('转到帖末 ↓','end-page','web-link')}${ps(text.forum.intro)}<table class="vitals"><caption>1972—2020 / 异常体检表</caption><thead><tr>${['届别','姓名','体温','脉搏','体检备注'].map(x=>`<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>${text.forum.vitals.map(row=>`<tr>${row.map(cell=>`<td>${e(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table>${pic(ctx,'vitals-scan','附件：1972 届异常体检表原件','scan-thumb')}${ps(text.forum.body)}<nav class="section-nav">${!ctx.state.get('fakeMessage')?b('读完并归档此帖','read-forum','pixel-btn','data-forum-end'):`${pixel('查看 00:14 消息','page:message')}${pixel('医务室后台','page:clinic')}${pixel('打开归档终端','terminal')}`}</nav></section>`;
+  if (!ctx.state.get('forumOpen')) return `<section class="web-page forum-page" ${art(ctx,'forum-paper')}>${intro('七闻论坛','PRIVATE BBS / 豫南地方文史')}${auth('forum','内部版块 · 登录认证','需输入 8 位大写字母。旧教学楼墙面还留着口令规则。',8)}<nav class="section-nav">${backBtn()}</nav></section>`;
+  return `<section class="web-page forum-page" ${art(ctx,'forum-paper')}>${intro(e(text.forum.title),'七闻论坛 / 老校医赵弘远 · 2026-06-05 22:10')}<span class="live-tag" aria-live="polite" data-online>当前在线人数：${state.online ? '2 · 另一位访客归属：罗山县北街66号老校区 · 实验楼后院井底' : '1'}</span> ${b('转到帖末 ↓','end-page','web-link')}${ps(text.forum.intro)}<table class="vitals"><caption>1972—2020 / 异常体检表</caption><thead><tr>${['届别','姓名','体温','脉搏','体检备注'].map(x=>`<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>${text.forum.vitals.map(row=>`<tr>${row.map(cell=>`<td>${e(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table>${pic(ctx,'vitals-scan','附件：1972 届异常体检表原件','scan-thumb')}${ps(text.forum.body)}<nav class="section-nav">${!ctx.state.get('fakeMessage')?b('读完并归档此帖（触发 00:14 新消息）','read-forum','pixel-btn','data-forum-end'):`${pixel('✓ 查看 00:14 消息 →','page:message')}${pixel('医务室后台','page:clinic')}${pixel('打开归档终端','terminal')}`}${backBtn()}</nav></section>`;
 }
 function message(ctx) {
   const received = ctx.state.get('fakeMessage');
-  return `<section class="web-page message-page" ${art(ctx,'forum-paper')}>${intro('凌晨 00:14 · 陈宇发来新消息','微信 / 离线消息同步')}<p>${received?'三条消息来自已经失联的联系人。对话与新自拍已缓存于微信窗口。':'消息尚未到达。归档七闻论坛的置顶帖后可查看。'}</p><nav class="section-nav">${received?`${pixel('医务室后台','page:clinic')}${pixel('打开归档终端','terminal')}`:pixel('前往七闻论坛','page:forum')}</nav></section>`;
+  return `<section class="web-page message-page" ${art(ctx,'forum-paper')}>${intro('凌晨 00:14 · 陈宇发来新消息','微信 / 离线消息同步')}<p>${received?'三条消息来自已经失联的联系人。对话与新自拍已缓存于微信窗口（点击右侧手机自拍可增强曝光）。':'消息尚未到达。归档七闻论坛的置顶帖后可查看。'}</p><nav class="section-nav">${received?`${pixel('✓ 前往医务室后台 →','page:clinic')}${pixel('打开归档终端','terminal')}`:pixel('前往七闻论坛','page:forum')}${backBtn()}</nav></section>`;
 }
 function clinic(ctx) {
-  return `<section class="web-page clinic-page" ${art(ctx,'archive-paper')}>${intro('医务室与后勤旧档库','北街校区 / WINDOWS 98')}${ctx.state.get('clinicOpen') ? `<p>已解密 · 1968／1972／2026 旧档</p><nav class="section-nav">${pixel('进入校史档案总库','page:archive')}${pixel('直接打开归档终端','terminal')}</nav>${text.clinic.map(([name,lines],i)=>`<details class="scan" ${i===1?'open':''}><summary>${e(name)}</summary>${ps(lines)}${i<2?pic(ctx,['pact-scan','diary-scan'][i],'查看原件','scan-thumb'):pixel('回放最后 15 秒','recording:well-backup')}</details>`).join('')}` : auth('clinic','后台病历库 · 访问控制','罗高建校四位年份 ＋ 1959 年荒年掩埋记录的月日（共 8 位数字）。',8,true)}</section>`;
+  return `<section class="web-page clinic-page" ${art(ctx,'archive-paper')}>${intro('医务室与后勤旧档库','北街校区 / WINDOWS 98')}${ctx.state.get('clinicOpen') ? `<p>✓ 已解密 · 1968／1972／2026 旧档（请展开查阅并记住学号 <b>720419</b>）</p><nav class="section-nav">${pixel('✓ 进入校史档案总库 →','page:archive')}${pixel('直接打开归档终端','terminal')}${backBtn()}</nav>${text.clinic.map(([name,lines],i)=>`<details class="scan" ${i===1?'open':''}><summary>${e(name)}</summary>${ps(lines)}${i<2?pic(ctx,['pact-scan','diary-scan'][i],'查看原件','scan-thumb'):pixel('回放最后 15 秒','recording:well-backup')}</details>`).join('')}` : `${auth('clinic','后台病历库 · 访问控制','罗高建校四位年份 ＋ 1959 年荒年掩埋记录的月日（共 8 位数字）。',8,true)}<nav class="section-nav">${backBtn()}</nav>`}</section>`;
 }
 function archive(ctx) {
-  return `<section class="web-page clinic-page" ${art(ctx,'archive-paper')}>${intro('校史档案总库','北街校区 / 学籍检索')}${ctx.state.get('recordOpen')?`<p>原始学籍卡已调出。</p>${pixel('查看学籍与阴榜','page:intrusion')}`:auth('archive','原始学籍卡检索','请输入第一任「替身」的 6 位原始学号。',6,true)}<nav class="section-nav">${link('查找医务室旧档','clinic')}</nav></section>`;
+  return `<section class="web-page clinic-page" ${art(ctx,'archive-paper')}>${intro('校史档案总库','北街校区 / 学籍检索')}${ctx.state.get('recordOpen')?`<p>✓ 原始学籍卡已调出。</p>${pixel('✓ 查看学籍与阴榜 →','page:intrusion')}`:auth('archive','原始学籍卡检索','请输入第一任「替身」的 6 位原始学号。',6,true)}<nav class="section-nav">${link('查找医务室旧档','clinic')} ${backBtn()}</nav></section>`;
 }
 function intrusion(ctx) {
-  if (!ctx.state.get('recordOpen')) return `<section class="web-page intruded" ${art(ctx,'intrusion-screen')}>${intro('学籍索引未授权','WARNING / 北街档案总库')}<p>验证原始学号后才能读取替身名录。</p>${pixel('返回档案总库','page:archive')}</section>`;
+  if (!ctx.state.get('recordOpen')) return `<section class="web-page intruded" ${art(ctx,'intrusion-screen')}>${intro('学籍索引未授权','WARNING / 北街档案总库')}<p>验证原始学号后才能读取替身名录。</p>${pixel('返回档案总库','page:archive')} ${backBtn()}</section>`;
   const revoked = ctx.state.get('revoked');
-  return `<section class="web-page intruded" ${art(ctx,'intrusion-screen')}>${intro('学籍索引已遭篡改','WARNING / 2026 阴榜替身名录')}<div class="scan"><b>1972 届失踪学生原始学籍卡</b>${ps(text.record)}${pic(ctx,'record-scan','查看学籍卡原件','scan-thumb')}</div><div class="roll">${text.roll.map(line=>`<p data-roll-line>${e(line.replace(/^• /,''))}</p>`).join('')}<p data-roll-alias>2026年 井下司典（伴读）：<strong data-name></strong><i class="caret" aria-hidden="true"></i></p><p data-warning hidden>IP 定位已锁定……距离北街老校区 2.8 公里……雾气正在向你靠近……</p></div><nav class="section-nav">${revoked?'<b>血契已注销 · 可提交救援资料</b>':b('注销血契','revoke','case-btn danger',hasAll(ctx)?'':'disabled')}${b('进入终局抉择','terminal','case-btn danger',connected(ctx,'decision'))}</nav>${!revoked && !hasAll(ctx)?'<p>尚未集齐八份核心线索，查看线索簿补齐后可注销。</p>':''}</section>`;
+  return `<section class="web-page intruded" ${art(ctx,'intrusion-screen')}>${intro('学籍索引已遭篡改','WARNING / 2026 阴榜替身名录')}<div class="scan"><b>1972 届失踪学生原始学籍卡</b>${ps(text.record)}${pic(ctx,'record-scan','查看学籍卡原件','scan-thumb')}</div><div class="roll">${text.roll.map(line=>`<p data-roll-line>${e(line.replace(/^• /,''))}</p>`).join('')}<p data-roll-alias>2026年 井下司典（伴读）：<strong data-name></strong><i class="caret" aria-hidden="true"></i></p><p data-warning hidden>IP 定位已锁定……距离北街老校区 2.8 公里……雾气正在向你靠近……</p></div><nav class="section-nav">${revoked?'<b>✓ 血契已注销 · 可提交救援资料</b>':b('注销血契','revoke','case-btn danger',hasAll(ctx)?'':'disabled')}${b('进入终局抉择 →','terminal','case-btn danger',connected(ctx,'decision'))}${backBtn()}</nav>${!revoked && !hasAll(ctx)?`<p>尚未集齐八份核心线索（当前 ${ctx.state.get('clues').length}/8），点击顶部「线索簿」查看缺失项后可注销。</p>`:''}</section>`;
 }
 export function renderPage(ctx,state) {
   return ({search:()=>search(ctx,state.query),school:()=>school(ctx),map:()=>map(ctx),bbs:()=>bbs(ctx),shop:()=>shop(ctx),forum:()=>forum(ctx,state),message:()=>message(ctx),clinic:()=>clinic(ctx),archive:()=>archive(ctx),intrusion:()=>intrusion(ctx)})[state.page]();

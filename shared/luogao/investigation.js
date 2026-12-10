@@ -196,21 +196,59 @@ export function mountInvestigation(context) {
     addClues(context,'source'); sync();
     popup('查看网页源代码 · index.htm',`<pre>${e(text.source)}</pre><nav class="section-nav">${b('追踪至七闻论坛','page:forum','pixel-btn')}</nav>`);
   }
+  function markInspected(id) {
+    const prev = context.state.get('inspectedPhotos') ?? [];
+    if (!prev.includes(id)) {
+      context.state.set('inspectedPhotos', [...prev, id]);
+    }
+  }
+  function modalNextMarkup(id) {
+    const inspected = (context.state.get('inspectedPhotos') ?? []).includes(id);
+    if (id === 'class-redacted') {
+      return `<div class="modal-next" data-modal-next ${inspected ? '' : 'hidden'}><p class="next-badge">✓ 已记录「1972 届毕业照红墨涂脸」线索 · 已解锁后续站点</p><nav class="section-nav">${b('前往老刘头大肠汤官网 →','page:shop','pixel-btn gate-unlocked')}${b('前往七闻论坛 →','page:forum','pixel-btn gate-unlocked')}${b('关闭并返回帖子','close','pixel-btn')}</nav></div>`;
+    }
+    if (id === 'vitals-scan') {
+      return `<div class="modal-next" data-modal-next ${inspected ? '' : 'hidden'}><p class="next-badge">✓ 已核对「1972 届异常体检表」原件字段</p><nav class="section-nav">${!context.state.get('fakeMessage')?b('归档此帖并接收 00:14 消息 →','read-forum','pixel-btn gate-unlocked'):b('前往医务室后台 →','page:clinic','pixel-btn gate-unlocked')}${b('关闭弹窗','close','pixel-btn')}</nav></div>`;
+    }
+    if (id === 'hallway') {
+      return `<div class="modal-next" data-modal-next ${inspected ? '' : 'hidden'}><p class="next-badge">✓ 已记录线索「校训八字首字母大写：QZCSZYCM」</p><nav class="section-nav">${b('前往七闻论坛输入口令 →','page:forum','pixel-btn gate-unlocked')}${b('关闭弹窗','close','pixel-btn')}</nav></div>`;
+    }
+    if (id === 'selfie-dark') {
+      return `<div class="modal-next" data-modal-next ${inspected ? '' : 'hidden'}><p class="next-badge">✓ 已记录「00:15 老校门自拍异常」影像证据</p><nav class="section-nav">${b('前往医务室后台 →','page:clinic','pixel-btn gate-unlocked')}${b('打开归档终端','terminal','pixel-btn')}${b('关闭弹窗','close','pixel-btn')}</nav></div>`;
+    }
+    if (id === 'soup') {
+      return `<div class="modal-next"><p class="next-badge">✓ 已查看老刘头大肠汤档案图</p><nav class="section-nav">${b('查看：老店三代传人隐藏笔记 →','ledger','pixel-btn gate-unlocked')}${b('关闭弹窗','close','pixel-btn')}</nav></div>`;
+    }
+    if (id === 'soup-dark') {
+      return `<div class="modal-next"><p class="next-badge">✓ 已记录「1968 年夜摊死规矩与 1959 粮票」</p><nav class="section-nav">${b('前往七闻论坛（口令 QZCSZYCM）→','page:forum','pixel-btn gate-unlocked')}${b('关闭弹窗','close','pixel-btn')}</nav></div>`;
+    }
+    if (id === 'pact-scan' || id === 'diary-scan') {
+      return `<div class="modal-next"><p class="next-badge">✓ 已调阅密档原件（关键学号：720419）</p><nav class="section-nav">${b('进入校史档案总库 →','page:archive','pixel-btn gate-unlocked')}${b('关闭弹窗','close','pixel-btn')}</nav></div>`;
+    }
+    if (id === 'record-scan') {
+      return `<div class="modal-next" data-modal-next ${inspected ? '' : 'hidden'}><p class="next-badge">✓ 已核对「陈文斌原始学籍卡（720419）」</p><nav class="section-nav">${b('返回阴榜页面注销血契 →','close','pixel-btn gate-unlocked')}</nav></div>`;
+    }
+    return `<div class="modal-next"><p class="next-badge">✓ 已记录该影像档案</p><nav class="section-nav">${b('关闭并返回','close','pixel-btn')}</nav></div>`;
+  }
   function photo(id) {
     const entry=photoData[id];
     if (!entry) return;
-    if (id==='class-redacted' && !context.state.get('bbsPhotoChecked')) {
-      context.state.set('bbsPhotoChecked', true);
+    if (id==='class-redacted') {
+      if (!context.state.get('bbsPhotoChecked')) {
+        context.state.set('bbsPhotoChecked', true);
+      }
+      addClues(context,'bbs');
       sound(context,'notice');
       drawPage({keep:true});
     }
     const [title,alternate,caption,reveal,initial=20]=entry;
     if (id==='hallway') {addClues(context,'motto');sync();}
+    if (!['class-redacted','vitals-scan','record-scan','hallway','selfie-dark'].includes(id)) markInspected(id);
     const originalButton = id==='hallway' ? b('查看原图','original','pixel-btn') : '';
     const detail=inspection[id];
     const picture=image(context,id,title,'data-photo');
-    const plate=detail ? `<figure class="evidence-photo" style="--ratio:${detail[0]}">${picture}${b('＋','inspect-photo','photo-point',`style="--x:${detail[2]}%;--y:${detail[3]}%" aria-label="核对${detail[1]}" aria-expanded="false"`)}</figure><p class="inspect-hint">点击影像上的「＋」，查看原件字段。</p><p class="inspect-result" data-inspected hidden>${e(detail[4])}</p>` : picture;
-    popup(title,`${plate}${caption?`<p>${e(caption)}</p>`:''}${originalButton}${alternate ? `<label class="exposure" ${originalButton?'hidden':''}>增强图像曝光 <input type="range" aria-label="增强图像曝光" min="0" max="100" value="${initial}" data-exposure><output data-level>${initial}%</output></label><p data-reveal hidden>${e(reveal)}</p>` : ''}`);
+    const plate=detail ? `<figure class="evidence-photo" style="--ratio:${detail[0]}">${picture}${b('＋','inspect-photo','photo-point',`style="--x:${detail[2]}%;--y:${detail[3]}%" aria-label="核对${detail[1]}" aria-expanded="false"`)}</figure><p class="inspect-hint">点击影像上的「＋」，核对原件字段并解锁下一步。</p><p class="inspect-result" data-inspected hidden>${e(detail[4])}</p>` : picture;
+    popup(title,`${plate}${caption?`<p>${e(caption)}</p>`:''}${originalButton}${alternate ? `<label class="exposure" ${originalButton?'hidden':''}>增强图像曝光 <input type="range" aria-label="增强图像曝光" min="0" max="100" value="${initial}" data-exposure><output data-level>${initial}%</output></label><p data-reveal hidden>${e(reveal)}</p>` : ''}${modalNextMarkup(id)}`);
     if (!alternate) return;
     const slider=$('[data-exposure]');
     const img=$('[data-photo]');
@@ -223,7 +261,12 @@ export function mountInvestigation(context) {
         shown=newShown;
         img.src=context.assets.url(shown?alternate:id);
         $('[data-reveal]').hidden=!shown;
-        if (shown) sound(context,'static');
+        if (shown) {
+          sound(context,'static');
+          markInspected(id);
+          const nextBox = modalBody.querySelector('[data-modal-next]');
+          if (nextBox) nextBox.hidden = false;
+        }
       }
       img.style.filter=`brightness(${newShown ? 1 : .85 + value/180})`;
     }
@@ -288,9 +331,12 @@ export function mountInvestigation(context) {
     if (kind==='site') {
       const i=Number(arg);const [title,desc]=text.points[i];
       const visited=context.state.get('visitedSites') ?? [];
-      if (!visited.includes(i)) {context.state.set('visitedSites',[...visited,i]);drawPage({keep:true});}
+      const nextVisited = visited.includes(i) ? visited : [...visited, i];
+      if (!visited.includes(i)) {context.state.set('visitedSites',nextVisited);drawPage({keep:true});}
       if (i===1) {addClues(context,'motto');sync();}
-      popup(title,`${image(context,siteArt[i],title)}<p>${e(desc.split('（点击')[0])}</p>${i===1?b('检查三楼最东侧窗户','window','pixel-btn'):''}${i===4?b('进入医务室加密入口','page:clinic','pixel-btn'):''}${i===5?picWell():''}`); return;
+      const hasSrc = clues(context).includes('source');
+      const archiveReady = hasSrc && nextVisited.length >= 2;
+      popup(title,`${image(context,siteArt[i],title)}<p>${e(desc.split('（点击')[0])}</p><div class="modal-next"><p class="next-badge">✓ 已记录点位勘察（进度：${nextVisited.length} / 6 处）</p><nav class="section-nav">${i===1?b('检查三楼最东侧窗户','window','pixel-btn gate-unlocked'):''}${i===4?b('进入医务室加密入口 →','page:clinic','pixel-btn gate-unlocked'):''}${i===5?picWell():''}${archiveReady?b('前往校史档案总库 →','page:archive','pixel-btn gate-unlocked'):''}${b('返回平面图继续勘察','close','pixel-btn')}</nav></div>`); return;
     }
     switch (act) {
       case 'home':if (page==='search') search();else void leave('search');break;
@@ -303,13 +349,24 @@ export function mountInvestigation(context) {
         const note=$('[data-inspected]');
         note.hidden=!note.hidden;
         target.setAttribute('aria-expanded',String(!note.hidden));
+        if (!note.hidden) {
+          sound(context,'notice');
+          for (const pid of ['class-redacted','vitals-scan','record-scan']) {
+            if (modalBody.querySelector('.evidence-photo') && $('[data-modal-title]')?.textContent?.includes(pid==='class-redacted'?'毕业照':pid==='vitals-scan'?'体检表':'学籍卡')) {
+              markInspected(pid);
+            }
+          }
+          const nextBox = modalBody.querySelector('[data-modal-next]');
+          if (nextBox) nextBox.hidden = false;
+          drawPage({keep:true});
+        }
         break;
       }
       case 'original': target.hidden=true;$('[data-exposure]').parentElement.hidden=false;$('[data-exposure]').focus();break;
-      case 'ledger':addClues(context,'ledger');sound(context,'static');drawPage();break;
+      case 'ledger':addClues(context,'ledger');sound(context,'static');if(modal.open)modal.close();drawPage();break;
       case 'end-page':web.scrollTop=web.scrollHeight;break;
       case 'read-forum':readForum();break;
-      case 'window':popup('三楼东侧窗口',`${image(context,'night-school','东侧绿灯')}<p>凌晨五点未到，窗玻璃内侧为何布满湿漉漉的手印？</p>`);break;
+      case 'window':context.state.set('windowChecked',true);sound(context,'static');popup('三楼东侧窗口',`${image(context,'night-school','东侧绿灯')}<p>凌晨五点未到，窗玻璃内侧为何布满湿漉漉的手印？</p><div class="modal-next"><p class="next-badge">✓ 已记录「三楼东侧窗口异常手印」</p><nav class="section-nav">${b('返回平面图继续勘察','close','pixel-btn gate-unlocked')}</nav></div>`);break;
       case 'old-chat':popup('陈宇 · 失联前的聊天缓存',`<div class="phone-scroller" style="background:#2f4639">${oldChat(context)}</div>`);break;
       case 'revoke':if(context.state.get('recordOpen') && hasAll(context)){context.state.set('revoked',true);sound(context,'notice');drawPage({keep:true});}break;
       case 'terminal':void leave('decision');break;

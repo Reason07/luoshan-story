@@ -10,6 +10,8 @@
     "observer": "访客008942",
     "clues": [],
     "visitedSites": [],
+    "inspectedPhotos": [],
+    "windowChecked": false,
     "bbsPhotoChecked": false,
     "phoneReplies": [],
     "forumOpen": false,
