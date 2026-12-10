@@ -500,7 +500,12 @@
         "bgm-modal-horror",
         "bgm-school",
         "bgm-shop",
-        "bgm-shop-dark"
+        "bgm-shop-dark",
+        "bell",
+        "notice",
+        "siren",
+        "static",
+        "strings"
       ],
       "signals": [
         {
@@ -544,7 +549,11 @@
         "bgm-modal-horror",
         "bgm-school",
         "bgm-shop",
-        "bgm-shop-dark"
+        "bgm-shop-dark",
+        "bell",
+        "notice",
+        "siren",
+        "strings"
       ],
       "signals": [
         {
@@ -599,7 +608,11 @@
         "bgm-modal-horror",
         "bgm-school",
         "bgm-shop",
-        "bgm-shop-dark"
+        "bgm-shop-dark",
+        "bell",
+        "notice",
+        "siren",
+        "strings"
       ],
       "signals": [
         {
@@ -662,7 +675,11 @@
         "bgm-modal-horror",
         "bgm-school",
         "bgm-shop",
-        "bgm-shop-dark"
+        "bgm-shop-dark",
+        "bell",
+        "notice",
+        "siren",
+        "strings"
       ],
       "signals": [
         {
@@ -720,7 +737,11 @@
         "bgm-modal-horror",
         "bgm-school",
         "bgm-shop",
-        "bgm-shop-dark"
+        "bgm-shop-dark",
+        "bell",
+        "notice",
+        "siren",
+        "strings"
       ],
       "signals": [
         {
@@ -776,7 +797,10 @@
         "bgm-modal-horror",
         "bgm-school",
         "bgm-shop",
-        "bgm-shop-dark"
+        "bgm-shop-dark",
+        "bell",
+        "notice",
+        "siren"
       ],
       "signals": [
         {
@@ -827,7 +851,9 @@
         "bgm-modal-horror",
         "bgm-school",
         "bgm-shop",
-        "bgm-shop-dark"
+        "bgm-shop-dark",
+        "siren",
+        "strings"
       ],
       "signals": [
         {
@@ -887,7 +913,10 @@
         "bgm-modal-horror",
         "bgm-school",
         "bgm-shop",
-        "bgm-shop-dark"
+        "bgm-shop-dark",
+        "notice",
+        "siren",
+        "strings"
       ],
       "signals": [
         {
@@ -949,7 +978,10 @@
         "bgm-modal-horror",
         "bgm-school",
         "bgm-shop",
-        "bgm-shop-dark"
+        "bgm-shop-dark",
+        "notice",
+        "siren",
+        "strings"
       ],
       "signals": [
         {
@@ -1003,7 +1035,11 @@
         "bgm-modal-horror",
         "bgm-school",
         "bgm-shop",
-        "bgm-shop-dark"
+        "bgm-shop-dark",
+        "bell",
+        "notice",
+        "siren",
+        "strings"
       ],
       "signals": [
         {
@@ -1060,7 +1096,9 @@
         "bgm-modal-horror",
         "bgm-school",
         "bgm-shop",
-        "bgm-shop-dark"
+        "bgm-shop-dark",
+        "siren",
+        "strings"
       ],
       "signals": [
         {
@@ -1110,7 +1148,8 @@
         "bgm-modal-horror",
         "bgm-school",
         "bgm-shop",
-        "bgm-shop-dark"
+        "bgm-shop-dark",
+        "strings"
       ],
       "signals": [
         {
@@ -1161,7 +1200,11 @@
         "bgm-modal-horror",
         "bgm-school",
         "bgm-shop",
-        "bgm-shop-dark"
+        "bgm-shop-dark",
+        "bell",
+        "notice",
+        "siren",
+        "strings"
       ],
       "signals": []
     },
@@ -1191,7 +1234,11 @@
         "bgm-modal-horror",
         "bgm-school",
         "bgm-shop",
-        "bgm-shop-dark"
+        "bgm-shop-dark",
+        "notice",
+        "siren",
+        "static",
+        "strings"
       ],
       "signals": []
     },
@@ -1222,7 +1269,11 @@
         "bgm-modal-horror",
         "bgm-school",
         "bgm-shop",
-        "bgm-shop-dark"
+        "bgm-shop-dark",
+        "notice",
+        "siren",
+        "static",
+        "strings"
       ],
       "signals": []
     },
@@ -1256,7 +1307,10 @@
         "bgm-modal-horror",
         "bgm-school",
         "bgm-shop",
-        "bgm-shop-dark"
+        "bgm-shop-dark",
+        "bell",
+        "siren",
+        "strings"
       ],
       "signals": []
     }

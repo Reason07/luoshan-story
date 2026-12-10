@@ -29,7 +29,7 @@ void start().catch((cause) => {
 async function start() {
     const base = new URL("./", document.baseURI);
     const params = new URLSearchParams(location.search);
-    const response = await fetch(new URL("graph.json", base));
+    const response = await fetch(new URL("graph.json?v=20261210d", base));
     if (!response.ok)
         throw new Error(`The story's graph.json could not be loaded (${response.status}).`);
     const graphText = await response.text();
