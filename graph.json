@@ -50,6 +50,48 @@
         "path": "assets/luogao/bgm-intrusion-terminal.ogg"
       }
     },
+    "bgm-school": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/bgm-school.ogg"
+      }
+    },
+    "bgm-map": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/bgm-map.ogg"
+      }
+    },
+    "bgm-shop": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/bgm-shop.ogg"
+      }
+    },
+    "bgm-message": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/bgm-message.ogg"
+      }
+    },
+    "bgm-clinic": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/bgm-clinic.ogg"
+      }
+    },
+    "bgm-archive": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/bgm-archive.ogg"
+      }
+    },
     "breakfast": {
       "type": "image",
       "source": {
