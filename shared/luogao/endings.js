@@ -1,6 +1,6 @@
 import {showBackdrop} from '../style/components.js';
 import {escape as e, paragraphs, image, button as b, observer, bindSound, soundButton, sound} from '../components/case-ui.js';
-import {text} from './views.js';
+import {text} from './views.js?v=20261210b';
 import {connectRecording, recordingMarkup} from '../components/case-recording.js';
 
 const titles={honor:['光荣榜上的新面孔','结局一 / 顺从献祭'],soup:['热气腾腾的大肠汤','结局二 / 伪人归来'],well:['地下早自习','结局三 / 井底时间循环'],rescue:['云覆灵山，大雾未散','结局四 / 清晨救援']};

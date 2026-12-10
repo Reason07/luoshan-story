@@ -3,7 +3,7 @@ import {escape as e, button as b, image, clueInfo, clues, hasAll, addClues, obse
 import {investigationShell} from '../components/investigation-shell.js';
 import {connectRecording, recordingMarkup, recordingTitle} from '../components/case-recording.js';
 import {crossChecks} from './evidence.js';
-import {pages, subject, text, siteArt, renderPage, renderPhone, oldChat, renderRoll} from './views.js';
+import {pages, subject, text, siteArt, renderPage, renderPhone, oldChat, renderRoll} from './views.js?v=20261210b';
 
 const photoData = {
   hallway:['朋友圈 · 旧教学楼走廊','hallway-revealed',text.photoCaption,text.photoReveal],

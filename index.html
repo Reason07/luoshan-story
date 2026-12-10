@@ -12,15 +12,24 @@
         display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
         background: radial-gradient(circle at center, #13221f 0%, #070d0c 100%);
         color: #eee9da; font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
-        transition: opacity .45s ease;
+        transition: opacity .35s ease;
+        padding: 24px; text-align: center;
       }
+      #boot-loader[hidden] { display: none; }
       #boot-loader .mark {
         width: 44px; height: 44px; display: grid; place-items: center;
         border: 1px solid #dfb676; color: #dfb676; font-size: 22px; font-weight: 700;
         box-shadow: 0 0 18px rgba(223,182,118,.25);
       }
       #boot-loader .title { font-size: 16px; letter-spacing: .24em; color: #dfb676; }
-      #boot-loader .sub { font-size: 12px; letter-spacing: .12em; color: #9caaa0; animation: blink 1.4s infinite; }
+      #boot-loader .sub { font-size: 12px; letter-spacing: .12em; color: #9caaa0; animation: blink 1.4s infinite; max-width: 460px; line-height: 1.6; }
+      #boot-loader .actions { display: none; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 6px; }
+      #boot-loader.is-error .actions { display: flex; }
+      #boot-loader .btn {
+        background: #172723; color: #eee9da; border: 1px solid #dfb676;
+        padding: 8px 16px; font-size: 13px; cursor: pointer; font-family: inherit;
+      }
+      #boot-loader .btn:hover { background: #223833; }
       @keyframes blink { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
     </style>
   </head>
@@ -29,35 +38,89 @@
       <div class="mark">邺</div>
       <div class="title">北街离线档案 · 2006</div>
       <div class="sub">正在接入罗山北街离线镜像终端…</div>
+      <div class="actions">
+        <button type="button" class="btn" id="btn-reload">刷新页面重试</button>
+        <button type="button" class="btn" id="btn-reset">重置存档并重开</button>
+      </div>
     </div>
     <script>
       (function () {
         var loader = document.getElementById('boot-loader');
-        function hideLoader() {
-          if (!loader || loader.dataset.done) return;
-          loader.dataset.done = '1';
-          loader.style.opacity = '0';
-          setTimeout(function () { loader && loader.remove(); }, 480);
-        }
-        window.addEventListener('story:error', function (e) {
+        var sub = loader ? loader.querySelector('.sub') : null;
+        var hasError = false;
+        var hideTimer = null;
+        var pendingSince = 0;
+
+        function showLoader(msg, isError) {
           if (!loader) return;
-          var sub = loader.querySelector('.sub');
-          if (sub) {
-            sub.style.color = '#e88574';
-            sub.style.animation = 'none';
-            sub.textContent = '加载异常：' + ((e.detail && e.detail.message) || '请刷新页面重试');
+          if (hideTimer) { clearTimeout(hideTimer); hideTimer = null; }
+          if (sub && msg) sub.textContent = msg;
+          if (isError) {
+            hasError = true;
+            loader.classList.add('is-error');
+            if (sub) { sub.style.color = '#e88574'; sub.style.animation = 'none'; }
           }
+          loader.hidden = false;
+          loader.style.opacity = '1';
+        }
+
+        function hideLoader() {
+          if (!loader || hasError || loader.hidden) return;
+          loader.style.opacity = '0';
+          if (hideTimer) clearTimeout(hideTimer);
+          hideTimer = setTimeout(function () {
+            if (!hasError && loader) loader.hidden = true;
+          }, 360);
+        }
+
+        document.getElementById('btn-reload')?.addEventListener('click', function () {
+          var url = new URL(location.href);
+          url.searchParams.set('v', String(Date.now()));
+          location.replace(url.toString());
         });
-        var timer = setInterval(function () {
-          var surf = document.querySelector('[data-playable-surface]');
-          if (surf && getComputedStyle(surf).opacity === '1') {
-            clearInterval(timer);
+        document.getElementById('btn-reset')?.addEventListener('click', function () {
+          try {
+            Object.keys(localStorage).forEach(function (k) {
+              if (k.indexOf('story:') === 0) localStorage.removeItem(k);
+            });
+          } catch (e) {}
+          var url = new URL(location.href);
+          url.searchParams.set('v', String(Date.now()));
+          location.replace(url.toString());
+        });
+
+        window.addEventListener('story:error', function (e) {
+          var msg = (e.detail && e.detail.message) || '节点加载异常，请刷新重试';
+          showLoader('加载异常：' + msg, true);
+        });
+
+        setInterval(function () {
+          if (hasError) return;
+          var surfaces = Array.prototype.slice.call(document.querySelectorAll('[data-playable-surface]'));
+          var hasVisible = surfaces.some(function (s) { return getComputedStyle(s).opacity === '1'; });
+          var hasPending = surfaces.some(function (s) { return getComputedStyle(s).opacity === '0'; });
+
+          if (surfaces.length === 0) {
+            // Initial boot or runtime failure wiped surfaces.
+            if (!pendingSince) pendingSince = Date.now();
+            if (Date.now() - pendingSince > 250) {
+              showLoader('正在接入罗山北街离线镜像终端…', false);
+            }
+            return;
+          }
+
+          if (hasPending && !hasVisible) {
+            if (!pendingSince) pendingSince = Date.now();
+            if (Date.now() - pendingSince > 350) {
+              showLoader('正在载入网页与档案资源…', false);
+            }
+          } else if (hasVisible) {
+            pendingSince = 0;
             hideLoader();
           }
         }, 120);
-        setTimeout(function () { clearInterval(timer); hideLoader(); }, 18000);
       })();
     </script>
-    <script type="module" src="story/story-web/runtime.js"></script>
+    <script type="module" src="story/story-web/runtime.js?v=20261210b"></script>
   </body>
 </html>
