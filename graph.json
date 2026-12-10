@@ -92,6 +92,48 @@
         "path": "assets/luogao/bgm-archive.ogg"
       }
     },
+    "bgm-shop-dark": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/bgm-shop-dark.ogg"
+      }
+    },
+    "bgm-modal-horror": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/bgm-modal-horror.ogg"
+      }
+    },
+    "bgm-ending-honor": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/bgm-ending-honor.ogg"
+      }
+    },
+    "bgm-ending-soup": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/bgm-ending-soup.ogg"
+      }
+    },
+    "bgm-ending-well": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/bgm-ending-well.ogg"
+      }
+    },
+    "bgm-ending-rescue": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/bgm-ending-rescue.ogg"
+      }
+    },
     "breakfast": {
       "type": "image",
       "source": {

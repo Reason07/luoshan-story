@@ -263,6 +263,7 @@ export function mountInvestigation(context) {
         $('[data-reveal]').hidden=!shown;
         if (shown) {
           sound(context,'static');
+          context.audio.music('bgm-modal-horror',{fade:0.6});
           markInspected(id);
           const nextBox = modalBody.querySelector('[data-modal-next]');
           if (nextBox) nextBox.hidden = false;
@@ -363,10 +364,10 @@ export function mountInvestigation(context) {
         break;
       }
       case 'original': target.hidden=true;$('[data-exposure]').parentElement.hidden=false;$('[data-exposure]').focus();break;
-      case 'ledger':addClues(context,'ledger');sound(context,'static');context.audio.music('bgm-shop',{fade:0.8});if(modal.open)modal.close();drawPage();break;
+      case 'ledger':addClues(context,'ledger');sound(context,'static');context.audio.music('bgm-shop-dark',{fade:0.8});if(modal.open)modal.close();drawPage();break;
       case 'end-page':web.scrollTop=web.scrollHeight;break;
       case 'read-forum':readForum();break;
-      case 'window':context.state.set('windowChecked',true);sound(context,'static');popup('三楼东侧窗口',`${image(context,'night-school','东侧绿灯')}<p>凌晨五点未到，窗玻璃内侧为何布满湿漉漉的手印？</p><div class="modal-next"><p class="next-badge">✓ 已记录「三楼东侧窗口异常手印」</p><nav class="section-nav">${b('返回平面图继续勘察','close','pixel-btn gate-unlocked')}</nav></div>`);break;
+      case 'window':context.state.set('windowChecked',true);sound(context,'static');context.audio.music('bgm-modal-horror',{fade:0.6});popup('三楼东侧窗口',`${image(context,'night-school','东侧绿灯')}<p>凌晨五点未到，窗玻璃内侧为何布满湿漉漉的手印？</p><div class="modal-next"><p class="next-badge">✓ 已记录「三楼东侧窗口异常手印」</p><nav class="section-nav">${b('返回平面图继续勘察','close','pixel-btn gate-unlocked')}</nav></div>`);break;
       case 'old-chat':popup('陈宇 · 失联前的聊天缓存',`<div class="phone-scroller" style="background:#2f4639">${oldChat(context)}</div>`);break;
       case 'revoke':if(context.state.get('recordOpen') && hasAll(context)){context.state.set('revoked',true);sound(context,'notice');drawPage({keep:true});}break;
       case 'terminal':void leave('decision');break;
@@ -374,6 +375,7 @@ export function mountInvestigation(context) {
   },{signal});
   const picWell=()=>b('查看井盖特写','photo:stone-well','pixel-btn');
   function sceneTrack() {
+    if (page === 'shop' && clues(context).includes('ledger')) return 'bgm-shop-dark';
     const mapTracks = {
       search: 'north-street-theme',
       school: 'bgm-school',

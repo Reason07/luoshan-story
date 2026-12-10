@@ -14,7 +14,7 @@ export function mountEnding(context,id) {
   const stage=root.querySelector('.ending-stage');
   let epilogueTimer;
   let part=context.position.get()?.part ?? 0;
-  root.querySelector('[data-tools]').innerHTML=soundButton();bindSound(context);
+  root.querySelector('[data-tools]').innerHTML=soundButton();bindSound(context, `bgm-ending-${id}`);
   function show({restoreScroll=false}={}) {
     const scroll=area.scrollTop;
     const lines=text.endings[id];
