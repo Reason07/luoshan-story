@@ -1,4 +1,4 @@
-import text from './script.json' with {type:'json'};
+import text from './script-data.js';
 import {escape as e, paragraphs as ps, image, button as b, observer, hasAll, connected} from '../components/case-ui.js';
 export {text};
 export const pages = {

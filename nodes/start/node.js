@@ -1,6 +1,6 @@
 import {showBackdrop} from '../../shared/style/components.js';
 import {bindSound, soundButton} from '../../shared/components/case-ui.js';
-import script from '../../shared/luogao/script.json' with {type:'json'};
+import script from '../../shared/luogao/script-data.js';
 
 export function mount(context) {
   const root = context.root;
