@@ -286,8 +286,8 @@ export function mountInvestigation(context) {
     if (secret!==({forum:'QZCSZYCM',clinic:'19581202',archive:'720419'})[kind]) {
       error.textContent=kind==='archive'?'查无此人。请核对六位原始学号。':'口令不符，权限未授予。';return;
     }
-    if (kind==='forum') {context.state.set('forumOpen',true);drawPage();}
-    if (kind==='clinic') {context.state.set('clinicOpen',true);addClues(context,'clinic');drawPage();}
+    if (kind==='forum') {context.state.set('forumOpen',true);context.audio.music('bgm-forum-clinic',{fade:1.0});drawPage();}
+    if (kind==='clinic') {context.state.set('clinicOpen',true);addClues(context,'clinic');context.audio.music('bgm-forum-clinic',{fade:1.0});drawPage();}
     if (kind==='archive') {
       if (!context.state.get('clinicOpen')) {error.textContent='旧档库未授权，请先解锁医务室档案。';return;}
       if (!context.navigation.connected('intrusion') || navigating) return;
@@ -363,7 +363,7 @@ export function mountInvestigation(context) {
         break;
       }
       case 'original': target.hidden=true;$('[data-exposure]').parentElement.hidden=false;$('[data-exposure]').focus();break;
-      case 'ledger':addClues(context,'ledger');sound(context,'static');if(modal.open)modal.close();drawPage();break;
+      case 'ledger':addClues(context,'ledger');sound(context,'static');context.audio.music('bgm-bbs-shop',{fade:0.8});if(modal.open)modal.close();drawPage();break;
       case 'end-page':web.scrollTop=web.scrollHeight;break;
       case 'read-forum':readForum();break;
       case 'window':context.state.set('windowChecked',true);sound(context,'static');popup('三楼东侧窗口',`${image(context,'night-school','东侧绿灯')}<p>凌晨五点未到，窗玻璃内侧为何布满湿漉漉的手印？</p><div class="modal-next"><p class="next-badge">✓ 已记录「三楼东侧窗口异常手印」</p><nav class="section-nav">${b('返回平面图继续勘察','close','pixel-btn gate-unlocked')}</nav></div>`);break;
@@ -373,7 +373,13 @@ export function mountInvestigation(context) {
     }
   },{signal});
   const picWell=()=>b('查看井盖特写','photo:stone-well','pixel-btn');
-  root.querySelector('[data-tools]').innerHTML=soundButton();bindSound(context);
+  function sceneTrack() {
+    if (page === 'intrusion' || (page === 'archive' && context.state.get('recordOpen'))) return 'bgm-intrusion-terminal';
+    if (page === 'message' || page === 'clinic' || (page === 'forum' && context.state.get('forumOpen'))) return 'bgm-forum-clinic';
+    if (page === 'bbs' || page === 'shop') return 'bgm-bbs-shop';
+    return 'north-street-theme';
+  }
+  root.querySelector('[data-tools]').innerHTML=soundButton();bindSound(context, sceneTrack());
   $('[data-observer]').textContent=`CASE 008942 / 访客：${observer(context)}`;
   $('[data-act=home]').disabled = page!=='search' && !context.navigation.connected('search');
   drawPage({typing:page==='intrusion' && !saved});drawPhone();

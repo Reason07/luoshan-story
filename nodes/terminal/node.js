@@ -13,7 +13,7 @@ export function mount(context) {
   const root=context.root;
   const $=selector=>root.querySelector(selector);
   const backdrop=showBackdrop(context);
-  $('[data-tools]').innerHTML=`${context.navigation.canBack()?b('← 返回继续调查','back-prev','utility'):''}${soundButton()}`;bindSound(context);
+  $('[data-tools]').innerHTML=`${context.navigation.canBack()?b('← 返回继续调查','back-prev','utility'):''}${soundButton()}`;bindSound(context, 'bgm-intrusion-terminal');
   const options=decisionOptions({clinic:context.state.get('clinicOpen'),record:context.state.get('recordOpen'),revoked:context.state.get('revoked'),complete:hasAll(context)});
   const saved=context.position.get();
   const deadline=saved?.deadline ?? Date.now()+30000;

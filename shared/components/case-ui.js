@@ -25,9 +25,9 @@ export const connected = (context, id) => context.navigation.connected(id) ? '' 
 export const emit = (context, id) => { if (context.navigation.connected(id)) void context.navigation.emit(id); };
 export const sound = (context, id) => { if ((context.preferences.get().soundVolume ?? 1) > 0) void Promise.resolve(context.audio.sound(id)).catch(() => {}); };
 export const soundButton = () => `<button type="button" class="utility" data-music></button><button type="button" class="utility" data-sound></button>`;
-export function bindSound(context) {
-  // The runtime keeps the active track on the same playback timeline for the same asset ID.
-  context.audio.music('north-street-theme', {fade:1.2});
+export function bindSound(context, trackId = 'north-street-theme') {
+  // Crossfade to the scene-appropriate horror BGM track.
+  context.audio.music(trackId, {fade:1.2});
   const {signal} = context.lifecycle;
   for (const [selector,key,label,volume] of [
     ['[data-music]','musicVolume','BGM',0.7], ['[data-sound]','soundVolume','音效',0.65]

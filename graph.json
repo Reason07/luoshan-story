@@ -29,6 +29,27 @@
         "path": "assets/luogao/bell.wav"
       }
     },
+    "bgm-bbs-shop": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/bgm-bbs-shop.ogg"
+      }
+    },
+    "bgm-forum-clinic": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/bgm-forum-clinic.ogg"
+      }
+    },
+    "bgm-intrusion-terminal": {
+      "type": "audio",
+      "source": {
+        "kind": "workspace",
+        "path": "assets/luogao/bgm-intrusion-terminal.ogg"
+      }
+    },
     "breakfast": {
       "type": "image",
       "source": {
